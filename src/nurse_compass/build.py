@@ -1,0 +1,85 @@
+"""Render the guide into a static website (no server or database needed)."""
+
+from __future__ import annotations
+
+import datetime as dt
+import json
+import shutil
+from pathlib import Path
+
+from jinja2 import Environment, PackageLoader, select_autoescape
+
+from .models import Guide
+
+PACKAGE_DIR = Path(__file__).resolve().parent
+
+
+def make_env() -> Environment:
+    env = Environment(
+        loader=PackageLoader("nurse_compass", "templates"),
+        autoescape=select_autoescape(["html"]),
+        trim_blocks=True,
+        lstrip_blocks=True,
+    )
+    env.filters["longdate"] = lambda d: f"{d:%B} {d.day}, {d.year}"
+    return env
+
+
+def search_index(guide: Guide) -> list[dict]:
+    return [
+        {
+            "id": r.id,
+            "title": r.title,
+            "topic": guide.topic(r.topic_id).title,
+            "url": f"topics/{r.topic_id}.html#{r.id}",
+            "text": " ".join([r.summary, r.applies_to, *r.actions, *(c.label for c in r.citations)]),
+        }
+        for r in guide.requirements
+    ]
+
+
+def build_site(guide: Guide, out_dir: Path, today: dt.date | None = None) -> list[Path]:
+    """Write the full site to out_dir and return the list of pages written."""
+    today = today or dt.date.today()
+    out_dir = Path(out_dir)
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    (out_dir / "topics").mkdir(parents=True)
+    shutil.copytree(PACKAGE_DIR / "static", out_dir / "assets")
+
+    env = make_env()
+    review_days = int(guide.site.get("review_after_days", 365))
+    needs_review = {r.id for r in guide.requirements if r.needs_review(today, review_days)}
+    common = {
+        "site": guide.site,
+        "guide": guide,
+        "needs_review": needs_review,
+        "today": today,
+        "build_year": today.year,
+    }
+
+    pages: list[tuple[str, str, dict]] = [
+        ("index.html", "index.html", {"root": "", "page": "home"}),
+        ("quick-reference.html", "quick_reference.html", {"root": "", "page": "quick"}),
+        ("calendar.html", "calendar.html", {"root": "", "page": "calendar"}),
+        ("checklist.html", "checklist.html", {"root": "", "page": "checklist"}),
+        ("changes.html", "changes.html", {"root": "", "page": "changes"}),
+        ("about.html", "about.html", {"root": "", "page": "about"}),
+    ]
+    for topic in guide.topics:
+        pages.append(
+            (f"topics/{topic.id}.html", "topic.html", {"root": "../", "page": "topic", "topic": topic})
+        )
+
+    written = []
+    for rel_path, template, ctx in pages:
+        html = env.get_template(template).render(**common, **ctx)
+        path = out_dir / rel_path
+        path.write_text(html, encoding="utf-8")
+        written.append(path)
+
+    # A .js file (not .json) so search also works when pages are opened from disk.
+    index_js = "window.SEARCH_INDEX = " + json.dumps(search_index(guide)) + ";\n"
+    (out_dir / "assets" / "search-index.js").write_text(index_js, encoding="utf-8")
+    (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+    return written

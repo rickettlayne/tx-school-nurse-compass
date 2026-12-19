@@ -1,0 +1,49 @@
+id: abuse-and-mental-health
+title: Child abuse reporting, suicide prevention and mental health
+category: Disease, abuse and wellbeing
+summary: >-
+  Nurses are professionals under the Family Code and must personally report
+  suspected abuse or neglect within 48 hours. Districts must also have
+  suicide prevention procedures, including telling parents about warning
+  signs, and SB 12 consent rules apply to mental health services.
+requirements:
+  - id: abuse-reporting
+    title: Report suspected abuse or neglect within 48 hours
+    summary: >-
+      A professional, including a nurse, who has reasonable cause to believe
+      a child has been or may be abused or neglected must make a report no
+      later than 48 hours after first suspecting it. The professional may
+      not delegate the report or rely on someone else (such as a principal)
+      to make it.
+    actions:
+      - Report directly to the Texas Abuse Hotline (1-800-252-5400 or txabusehotline.org) or law enforcement.
+      - Document that you reported, when and the report number; follow district procedure for notifying administration.
+    applies_to: All school nurses (and all school professionals)
+    frequency: Each suspicion
+    deadline: Within 48 hours of first suspecting abuse or neglect
+    citations:
+      - label: Tex. Fam. Code §261.101
+        url: https://statutes.capitol.texas.gov/Docs/FA/htm/FA.261.htm#261.101
+      - label: Tex. Educ. Code §38.0041 (Abuse prevention policy and training)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.0041
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: suicide-prevention
+    title: Follow district suicide prevention procedures, including parent notice
+    summary: >-
+      District improvement plans must include suicide prevention programs
+      with a procedure for notifying the parent or guardian. Follow your
+      district's procedure for responding to warning signs and contacting
+      families.
+    actions:
+      - Know the district's suicide risk procedure and who to contact on your campus.
+    applies_to: Public school districts
+    frequency: Ongoing; training as district requires
+    citations:
+      - label: Tex. Educ. Code §11.252
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.11.htm#11.252
+      - label: Tex. Educ. Code §38.351 (Mental health resources)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.351
+    status: review
+    last_verified: 2026-12-19

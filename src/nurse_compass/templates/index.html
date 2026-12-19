@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>{{ site.tagline }}</h1>
+  <p class="lead">{{ site.description }}</p>
+  <div class="search">
+    <label for="q" class="sr-only">Search requirements</label>
+    <input id="q" type="search" placeholder="Search, for example: lice, epinephrine, 504, exemption" autocomplete="off">
+    <ul id="results" class="results" hidden></ul>
+  </div>
+  <ul class="stats">
+    <li><strong>{{ guide.topics | length }}</strong> topics</li>
+    <li><strong>{{ guide.requirements | length }}</strong> requirements</li>
+    <li><strong>{{ guide.requirements | map(attribute='citations') | map('length') | sum }}</strong> legal citations</li>
+  </ul>
+</section>
+
+<section class="notice">
+  <p>{{ site.current_session_note }}</p>
+  <p><a href="changes.html">See what changed recently &rarr;</a></p>
+</section>
+
+{% for category, topics in guide.categories() %}
+<section class="category">
+  <h2>{{ category }}</h2>
+  <div class="cards">
+    {% for t in topics %}
+    <a class="card" href="topics/{{ t.id }}.html">
+      <h3>{{ t.title }}</h3>
+      <p>{{ t.summary | truncate(170) }}</p>
+      <span class="card-meta">{{ t.requirements | length }} requirements
+        {% set review = t.requirements | selectattr('id', 'in', needs_review) | list | length %}
+        {% if review %}&middot; {{ review }} need review{% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

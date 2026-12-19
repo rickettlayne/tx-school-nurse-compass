@@ -1,0 +1,57 @@
+# Law and guidance changes that affected this guide, newest first.
+# Add an entry whenever you update content because a law, rule or guidance changed.
+- date: 2026-06-18
+  source: TEA
+  title: Updated draft rules for SB 12 health-services consent
+  summary: TEA posted updated draft rule text on notifying parents of changes in health services or monitoring. Not final; may change before adoption.
+  topics: [consent-and-notice]
+- date: 2026-05-01
+  source: DSHS rule
+  title: Audiometer registration cards discontinued
+  summary: Schools no longer register or report audiometer purchases or transfers to DSHS; track inventory locally. Electronic eye charts are now allowed for distance acuity.
+  topics: [screenings]
+- date: 2025-09-11
+  source: TEA
+  title: Updated SB 12 guidance for school nurses
+  summary: Clarified health-care services (active consent), health-related services and first aid (opt-out with notice), and general caregiving (always provided).
+  topics: [consent-and-notice]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: SB 12 parental consent for health services
+  summary: Created the framework for parental consent and notice before school health services and screenings.
+  topics: [consent-and-notice, screenings]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: SB 920 over-the-counter medication
+  summary: District policy may allow staff to give nonprescription medicine with a parent's written request, without a provider order.
+  topics: [medication]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: SB 1619 epinephrine delivery systems
+  summary: Unassigned epinephrine laws now cover any FDA-approved delivery system, including nasal spray.
+  topics: [emergencies]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: SB 865 CPR/AED and cardiac emergency response plans
+  summary: Expanded CPR/AED certification requirements and required cardiac emergency response plans by the 2027-28 school year.
+  topics: [emergencies]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: HB 549 airway clearance devices
+  summary: Each campus must have an airway clearance device and a trained employee, when obtainable by donation or funds.
+  topics: [emergencies]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: SB 2398 concussions in all school activities
+  summary: New district policy for non-athletic concussions and a TEA academic accommodations form.
+  topics: [concussion]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: HB 1586 downloadable exemption affidavit
+  summary: Families can download the conscientious exemption affidavit from DSHS instead of ordering it.
+  topics: [immunizations]
+- date: 2025-09-01
+  source: 89th Legislature
+  title: HB 1481 personal communication devices
+  summary: Phone ban or storage during the school day, with a physician-directive medical exception.
+  topics: [medication]

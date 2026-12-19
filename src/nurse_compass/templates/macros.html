@@ -1,0 +1,33 @@
+{% macro status_badge(req, needs_review) %}
+  {% if req.id in needs_review %}
+    <span class="badge badge-review" title="Confirm against the cited source before relying on the details">Needs review</span>
+  {% else %}
+    <span class="badge badge-ok" title="Checked against the cited source">Verified {{ req.last_verified.strftime('%b %Y') }}</span>
+  {% endif %}
+{% endmacro %}
+
+{% macro requirement_card(req, needs_review) %}
+<article class="req" id="{{ req.id }}">
+  <header class="req-head">
+    <h3><a href="#{{ req.id }}">{{ req.title }}</a></h3>
+    {{ status_badge(req, needs_review) }}
+  </header>
+  <p>{{ req.summary }}</p>
+  {% if req.recent_change %}
+    <p class="callout"><strong>Recent change:</strong> {{ req.recent_change }}</p>
+  {% endif %}
+  <dl class="facts">
+    <div><dt>Applies to</dt><dd>{{ req.applies_to }}</dd></div>
+    <div><dt>How often</dt><dd>{{ req.frequency }}</dd></div>
+    {% if req.deadline %}<div><dt>Deadline</dt><dd>{{ req.deadline }}</dd></div>{% endif %}
+  </dl>
+  <h4>What to do</h4>
+  <ul class="actions">
+    {% for a in req.actions %}<li>{{ a }}</li>{% endfor %}
+  </ul>
+  <h4>Legal source</h4>
+  <ul class="cites">
+    {% for c in req.citations %}<li><a href="{{ c.url }}" rel="noopener" target="_blank">{{ c.label }}</a></li>{% endfor %}
+  </ul>
+</article>
+{% endmacro %}

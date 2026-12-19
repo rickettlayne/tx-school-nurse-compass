@@ -1,0 +1,83 @@
+id: communicable-disease
+title: Communicable disease, exclusion and lice
+category: Disease, abuse and wellbeing
+summary: >-
+  School authorities must report notifiable conditions to the local health
+  authority, exclude students with certain conditions, notify parents about
+  head lice, and protect employees from bloodborne pathogens.
+requirements:
+  - id: disease-reporting
+    title: Report notifiable conditions to the local health authority
+    summary: >-
+      School authorities, including school nurses, must report suspected
+      cases of notifiable conditions (for example measles, pertussis or
+      outbreaks) to the local health department within the time frames DSHS
+      sets for each condition.
+    actions:
+      - Keep the current DSHS notifiable conditions list and your local health department's number in the health office.
+    applies_to: All public and private schools
+    frequency: Each suspected case
+    citations:
+      - label: Tex. Health & Safety Code §81.042
+        url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.81.htm#81.042
+      - label: DSHS notifiable conditions
+        url: https://www.dshs.texas.gov/notifiable-conditions
+    status: review
+    last_verified: 2026-12-19
+
+  - id: exclusion
+    title: Exclude students with conditions listed in DSHS rules
+    summary: >-
+      DSHS rules list conditions that require exclusion from school,
+      including fever, influenza, COVID-19, strep throat, chickenpox,
+      measles, pertussis, gastroenteritis, scabies and others. Many require
+      being fever-free for 24 hours without fever-reducing medicine before
+      return. Readmission can also be by a note from a physician, APRN or PA,
+      or a local health authority permit.
+    actions:
+      - Apply the DSHS exclusion criteria consistently and document readmission.
+    applies_to: All public and private schools
+    frequency: Each case
+    citations:
+      - label: 25 TAC §97.7 (Diseases requiring exclusion)
+        url: https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-97-7
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: lice
+    title: Notify parents about head lice
+    summary: >-
+      When an elementary school nurse learns a child has lice, the nurse
+      must notify that child's parent as soon as practicable and within 48
+      hours, and notify the parents of every child in the same classroom no
+      later than the fifth school day, without identifying the child. Notices
+      must include CDC treatment and prevention recommendations.
+    actions:
+      - Use a template letter that includes the CDC recommendations and does not name the child.
+    applies_to: Public elementary schools
+    frequency: Each case
+    deadline: Parent of child within 48 hours; classroom parents by the 5th school day
+    citations:
+      - label: Tex. Educ. Code §38.031
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.031
+      - label: DSHS managing head lice in schools
+        url: https://dshs.texas.gov/schoolhealth/lice/
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: bloodborne
+    title: Bloodborne pathogen exposure control plan
+    summary: >-
+      Texas governmental entities, including school districts, must have a
+      bloodborne pathogen exposure control plan meeting state law (modeled on
+      the federal OSHA standard), offer hepatitis B vaccine to employees at
+      risk, and record exposures.
+    actions:
+      - Review the district exposure control plan each year and train staff at risk.
+    applies_to: Public school districts
+    frequency: Annual review
+    citations:
+      - label: Tex. Health & Safety Code ch. 81, Subchapter H
+        url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.81.htm#81.301
+    status: review
+    last_verified: 2026-12-19

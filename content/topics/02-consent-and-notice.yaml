@@ -1,0 +1,97 @@
+id: consent-and-notice
+title: Parental consent and notice for health services (SB 12)
+category: Consent, records and privacy
+summary: >-
+  Senate Bill 12 (89th Legislature, 2025) changed when schools need a
+  parent's permission before a nurse acts. TEA guidance sorts care into four
+  groups: health-care services (need active consent first, except in an
+  emergency), health-related services such as first aid (provided unless a
+  parent opts out), general caregiving (always provided), and screening or
+  well-being forms (need prior consent). TEA rules on this are still in draft.
+requirements:
+  - id: sb12-health-care-consent
+    title: Get active parental consent before health-care services, except in emergencies
+    summary: >-
+      Health-care services require active, informed parental consent before
+      they are given. Emergency care is the exception. Districts may not use
+      a single blanket opt-in or a single blanket opt-out for all health
+      services.
+    actions:
+      - Check each student's consent record before non-emergency health-care services.
+      - Provide emergency care without waiting for consent, then notify the parent.
+      - Use your district's SB 12 consent form; do not create your own.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Each visit; consent forms collected each year
+    citations:
+      - label: Tex. Educ. Code §26.0083 (as amended by SB 12)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.26.htm#26.0083
+      - label: TEA updated SB 12 guidance (Sept. 11, 2025)
+        url: https://tea.texas.gov/about-tea/news-and-multimedia/correspondence/taa-letters/updated-sb-12-guidance-required-parental-rights-form-and-right-to-health-related-services-information
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: SB 12 (2025) created the consent framework; TEA posted updated draft rules on June 18, 2026.
+
+  - id: sb12-first-aid-opt-out
+    title: Give first aid and other health-related services unless a parent opted out
+    summary: >-
+      First aid is a health-related service. It does not need consent in
+      advance, and districts must not require an opt-in for first aid or for
+      services a reasonably prudent person would expect a school to provide
+      to most students. Parents may opt out in writing. General caregiving
+      (cleaning a scrape, applying a bandage, wiping a bloody nose) is
+      provided regardless.
+    actions:
+      - Keep a current list of students whose parents opted out of health-related services.
+      - Notify parents of health-related services before or after they are given, as district procedure requires.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Each visit
+    citations:
+      - label: TEA 89th Legislature FAQ (June 2026)
+        url: https://tea.texas.gov/about-tea/government-relations-and-legal/government-relations/89thlege-faqs-june-2026.pdf
+      - label: TEA updated SB 12 guidance
+        url: https://tea.texas.gov/about-tea/news-and-multimedia/correspondence/taa-letters/updated-sb-12-guidance-required-parental-rights-form-and-right-to-health-related-services-information
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: sb12-screening-consent
+    title: Get prior consent before health screenings and well-being questionnaires
+    summary: >-
+      A health screening form or well-being questionnaire needs a parent's
+      prior consent. DSHS has published an FAQ on how SB 12 applies to the
+      state-required vision, hearing and spinal screenings in public schools.
+    actions:
+      - Confirm consent status before each screening day and keep a list of students not screened.
+      - Follow the DSHS SB 12 FAQ for state-required screenings.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Before each screening
+    citations:
+      - label: DSHS SB 12 FAQ for screenings
+        url: https://www.dshs.texas.gov/sites/default/files/CHI-TXVHSS/mch-sb-12-faq-for-website-final-version-002.pdf
+      - label: TEA 89th Legislature FAQ (June 2026)
+        url: https://tea.texas.gov/about-tea/government-relations-and-legal/government-relations/89thlege-faqs-june-2026.pdf
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: sb12-notice
+    title: Tell parents which health-related services are available on the campus
+    summary: >-
+      Districts must notify parents of each health-related service available
+      on the campus and of the parent's right to withhold or decline consent.
+      Parent forms should be in plain language. TEA has also posted draft
+      rules on notifying parents when services or monitoring change.
+    actions:
+      - Review the campus service list in the district notice at the start of each year.
+      - Tell administration when a service is added or dropped so the notice can be updated.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Each school year and when services change
+    deadline: Superintendent compliance certification was due September 30, 2026.
+    calendar:
+      - month: 8
+        label: Confirm the SB 12 campus health-services notice and consent forms are current
+    citations:
+      - label: Tex. Educ. Code §26.0083(g)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.26.htm#26.0083
+      - label: TEA draft rule text (June 2026)
+        url: https://tea.texas.gov/laws-and-rules/draft-rule-text-to-comply-with-sb-12-tec-260083-june-2026.pdf
+    status: verified
+    last_verified: 2026-12-19

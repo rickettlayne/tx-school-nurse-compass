@@ -1,0 +1,32 @@
+name: Weekly law watch
+
+# Every Monday, check the official sources for changes. If any changed, open
+# (or update) a pull request that records the new fingerprints and lists the
+# topics a reviewer should re-verify before merging.
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays, 8 AM Central (standard time)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: nurse-compass watch --update --report law-watch-report.md
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: law-watch
+          title: "Law watch: official sources changed"
+          commit-message: "Law watch: record changed source fingerprints"
+          body-path: law-watch-report.md
+          add-paths: content/sources.lock.json
+          labels: law-watch

@@ -1,0 +1,43 @@
+id: school-health-program
+title: School health advisory council and coordinated school health
+category: Practice foundations
+summary: >-
+  Each district must have a School Health Advisory Council (SHAC) and a
+  coordinated school health program. Nurses are natural members and often
+  bring the health data the council needs.
+requirements:
+  - id: shac
+    title: Support the School Health Advisory Council
+    summary: >-
+      District boards must appoint a SHAC of at least five members, a
+      majority of them parents who are not district employees. It meets at
+      least four times a year (posted, recorded and with minutes) and
+      reports to the board at least yearly on health education, suicide and
+      abuse prevention, opioid instruction and related policies.
+    actions:
+      - Offer to serve on or present to the SHAC, with screening, immunization and health-office trends.
+    applies_to: Public school districts
+    frequency: At least four meetings each year
+    citations:
+      - label: Tex. Educ. Code §28.004
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.28.htm#28.004
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: coordinated-school-health
+    title: Coordinated school health program
+    summary: >-
+      Districts must implement a TEA-approved coordinated school health
+      program for elementary and middle school students, which includes
+      health services.
+    actions:
+      - Know which coordinated school health program your district uses.
+    applies_to: Public school districts (elementary and middle school)
+    frequency: Ongoing
+    citations:
+      - label: Tex. Educ. Code §38.013–38.014
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.013
+      - label: TEA coordinated school health
+        url: https://tea.texas.gov/health-safety-and-discipline/weather-and-disaster/coordinated-school-health/healthy-and-safe-school-environment-coordinated-school-health-model
+    status: review
+    last_verified: 2026-12-19

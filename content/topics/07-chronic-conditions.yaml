@@ -1,0 +1,134 @@
+id: chronic-conditions
+title: Diabetes, seizures, allergies and other chronic conditions
+category: Medications and chronic conditions
+summary: >-
+  Texas has specific laws for students with diabetes, seizure disorders and
+  food allergies, and federal disability law (Section 504 and IDEA) covers
+  students whose health conditions affect learning. The nurse typically
+  writes the individualized health plan and trains the staff who help.
+requirements:
+  - id: diabetes-plans
+    title: Diabetes management plans and individualized health plans
+    summary: >-
+      The parent provides a diabetes management and treatment plan from the
+      student's physician. The school nurse, in cooperation with the
+      parent, develops an individualized health plan from it. Students may
+      self-manage at school as the plan allows.
+    actions:
+      - Get the physician's diabetes management plan before or at the start of each year.
+      - Write or update the individualized health plan and share it with the staff who need it.
+    applies_to: Public schools with a student who has diabetes
+    frequency: Each school year and when orders change
+    calendar:
+      - month: 8
+        label: Collect diabetes management plans and update health plans
+    citations:
+      - label: Tex. Health & Safety Code ch. 168
+        url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.168.htm
+    status: review
+    last_verified: 2026-12-19
+
+  - id: diabetes-udca
+    title: Train unlicensed diabetes care assistants
+    summary: >-
+      The principal of each school with a student with diabetes must seek
+      employees who are not health care professionals to serve as unlicensed
+      diabetes care assistants (UDCAs): at least one if a full-time nurse is
+      assigned to the school, and at least three if not. Training follows
+      DSHS guidelines and is given by the school nurse or another qualified
+      health care professional. Employees cannot be penalized for refusing
+      to serve.
+    actions:
+      - Recruit and train the required number of UDCAs on each campus.
+      - Use the DSHS diabetes training guidelines and keep training records.
+    applies_to: Public schools with a student who has diabetes
+    frequency: Annual training
+    calendar:
+      - month: 8
+        label: Train unlicensed diabetes care assistants
+    citations:
+      - label: Tex. Health & Safety Code §168.004–168.005
+        url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.168.htm#168.004
+      - label: DSHS guidelines for training school employees on diabetes
+        url: https://www.dshs.texas.gov/sites/default/files/schoolhealth/Nursing%20Practice%20Resources/Guidelines-for-Training-School-Employees-on-Diabetes.pdf
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: seizure-plan
+    title: Accept and use seizure management and treatment plans
+    summary: >-
+      A parent may submit a seizure management and treatment plan,
+      developed with the student's treating physician on the TEA form. The
+      district reviews it before or at the start of the school year, at
+      enrollment, or as soon as practicable after a diagnosis. Employees who
+      give care under the plan are covered by statutory immunity.
+    actions:
+      - Review each submitted plan with the parent and share it with classroom staff.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Each school year
+    citations:
+      - label: Tex. Educ. Code §38.032
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.032
+      - label: TEA seizure management form FAQ
+        url: https://tea.texas.gov/academics/tea-seizure-management-treatment-form-faq.pdf
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: seizure-training
+    title: Complete seizure training (nurses) and seizure awareness training (staff)
+    summary: >-
+      School nurses must complete a TEA-approved online course on managing
+      students with seizure disorders. Other employees who regularly work
+      with students must complete a TEA-approved online seizure awareness
+      course.
+    actions:
+      - Complete the nurse course and keep the certificate.
+      - Track staff completion of the awareness course.
+    applies_to: Public school districts
+    frequency: As required by TEA rules
+    citations:
+      - label: Tex. Educ. Code §38.033
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.033
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: food-allergy
+    title: Food allergy and anaphylaxis policy
+    summary: >-
+      Districts and charter schools must adopt a policy for students with a
+      diagnosed food allergy at risk for anaphylaxis, based on the DSHS
+      "Guidelines for the Care of Students With Food Allergies At-Risk for
+      Anaphylaxis." The policy is reviewed every year, a summary of the
+      guidelines is posted on the district website each year, and parents
+      are asked at enrollment to disclose a child's food allergies.
+    actions:
+      - Review allergy information from enrollment forms and create emergency action plans.
+      - Train staff to recognize anaphylaxis.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Each school year
+    citations:
+      - label: Tex. Educ. Code §38.0151
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.0151
+      - label: Tex. Educ. Code §25.0022
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.25.htm#25.0022
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: section-504
+    title: Health services under Section 504 and IDEA
+    summary: >-
+      Students whose health conditions limit a major life activity may need
+      a Section 504 plan, and students in special education may need school
+      health services written into the IEP. The nurse often provides the
+      health assessment and the services.
+    actions:
+      - Take part in 504 and ARD meetings when health needs are discussed.
+    applies_to: All public schools receiving federal funds
+    frequency: As needed
+    citations:
+      - label: Section 504 (34 CFR Part 104)
+        url: https://www.ecfr.gov/current/title-34/part-104
+      - label: IDEA related services (34 CFR §300.34)
+        url: https://www.ecfr.gov/current/title-34/section-300.34
+    status: review
+    last_verified: 2026-12-19

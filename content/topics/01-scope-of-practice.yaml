@@ -1,0 +1,112 @@
+id: scope-of-practice
+title: Nursing scope, supervision and delegation
+category: Practice foundations
+summary: >-
+  School nurses practice under the Texas Nursing Practice Act and Board of
+  Nursing (BON) rules, not under school district policy alone. District policy
+  can never expand a nurse's legal scope, and a nurse keeps a duty to the
+  student even when a supervisor or policy says otherwise.
+requirements:
+  - id: npa-standards
+    title: Follow the Nursing Practice Act and BON standards in every setting
+    summary: >-
+      Every RN and LVN in a school must meet the BON's minimum standards of
+      nursing practice (accurate assessment, documentation, safe medication
+      practice, protecting confidentiality and reporting unsafe practice).
+      The BON's position statement on the duty of a nurse in any practice
+      setting says the nurse's duty to the patient comes first.
+    actions:
+      - Keep your license current and know the BON minimum standards (22 TAC §217.11).
+      - Decline an assignment or order you are not competent or legally allowed to perform, and document why.
+      - Use the BON "Safe Harbor" process when you are asked to do something you believe would violate your duty.
+    applies_to: All RNs and LVNs working in Texas schools
+    frequency: Ongoing
+    citations:
+      - label: Tex. Occ. Code ch. 301 (Nursing Practice Act)
+        url: https://statutes.capitol.texas.gov/Docs/OC/htm/OC.301.htm
+      - label: 22 TAC §217.11 (Standards of Nursing Practice)
+        url: https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-217-11
+      - label: BON Position Statements 15.13 and 15.14
+        url: https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html
+    status: review
+    last_verified: 2026-12-19
+
+  - id: lvn-supervision
+    title: LVNs must work under the direction of an RN or physician
+    summary: >-
+      An LVN may not practice independently in a school. BON Position
+      Statement 15.13 (Role of LVNs and RNs in School Health) says the LVN
+      practices under the supervision of an RN, APRN, physician, physician
+      assistant, podiatrist or dentist, and that the RN is responsible for
+      the comprehensive assessment and the individualized health plan.
+    actions:
+      - Confirm in writing who supervises each LVN and how that person can be reached.
+      - Keep nursing assessments, care-plan development and delegation decisions with the RN.
+    applies_to: Districts that employ LVNs
+    frequency: Ongoing
+    citations:
+      - label: BON Position Statement 15.13
+        url: https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html
+    status: review
+    last_verified: 2026-12-19
+
+  - id: delegation
+    title: Delegate tasks to unlicensed staff only under BON delegation rules
+    summary: >-
+      An RN may delegate some tasks (for example routine medication
+      administration) to unlicensed school staff only when BON delegation
+      rules allow it: the RN decides the task is safe to delegate for that
+      student, trains and verifies the person's competence, and supervises.
+      Some tasks are delegated by statute instead (for example diabetes care
+      assistants, epinephrine and opioid antagonist administration).
+    actions:
+      - Document each delegation, the training given and the competency check.
+      - Re-evaluate delegated tasks when a student's condition or the staff member changes.
+    applies_to: RNs who delegate to unlicensed personnel
+    frequency: Ongoing; re-check at least yearly
+    citations:
+      - label: 22 TAC ch. 225 (RN delegation, independent living environments)
+        url: https://www.bon.texas.gov/laws_and_rules_rules_and_regulations.asp.html
+      - label: BON Position Statement 15.13
+        url: https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html
+    status: review
+    last_verified: 2026-12-19
+
+  - id: license-renewal
+    title: Keep licensure and continuing education current
+    summary: >-
+      Texas nursing licenses renew every two years. Renewal requires the
+      BON's continuing competency hours, plus specific courses the law adds,
+      including the HHSC-approved human trafficking prevention course for
+      health care practitioners and the BON's jurisprudence and ethics hours
+      on the schedule set in BON rules.
+    actions:
+      - Track your renewal date and contact hours each cycle.
+      - Complete the human trafficking prevention course before renewing.
+    applies_to: All licensed nurses
+    frequency: Every 2 years
+    citations:
+      - label: 22 TAC §216.3 (Continuing competency requirements)
+        url: https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-216-3
+      - label: Tex. Occ. Code §116.002 (Human trafficking training)
+        url: https://statutes.capitol.texas.gov/Docs/OC/htm/OC.116.htm
+    status: review
+    last_verified: 2026-12-19
+
+  - id: no-staffing-ratio
+    title: Know that Texas sets no school nurse staffing ratio
+    summary: >-
+      Texas law does not require a nurse on every campus or set a
+      nurse-to-student ratio. Several laws therefore rely on trained
+      unlicensed staff when no nurse is present (diabetes care assistants,
+      epinephrine, opioid antagonists, seizure awareness, AEDs). The nurse is
+      usually the person who trains them.
+    actions:
+      - Map which campuses lack a full-time nurse and which trained staff cover each law there.
+    applies_to: All districts
+    frequency: Each school year
+    citations:
+      - label: TEA Coordinated School Health
+        url: https://tea.texas.gov/health-safety-and-discipline/weather-and-disaster/coordinated-school-health/healthy-and-safe-school-environment-coordinated-school-health-model
+    status: review
+    last_verified: 2026-12-19

@@ -1,0 +1,18 @@
+# Site-wide settings. Change the name here and rebuild; nothing else needs editing.
+name: Texas School Nurse Compass
+short_name: Nurse Compass
+tagline: Every legal requirement for Texas public school nurses, in plain language.
+description: >-
+  A free, source-cited reference to the state and federal requirements that
+  Texas public school nurses are responsible for: screenings, immunizations,
+  medications, emergencies, consent, records and more.
+# The date the whole content set was last reviewed against official sources.
+content_reviewed: 2026-12-19
+# Legislative context shown on the home page.
+current_session_note: >-
+  Includes changes from the 89th Texas Legislature (2025) and agency rules and
+  guidance published through December 2026. The 90th Legislature meets in
+  January 2027; expect updates after it adjourns.
+repo_url: https://github.com/rickettlayne/tx-school-nurse-compass
+# Requirements not re-verified within this many days are flagged "Needs review".
+review_after_days: 365

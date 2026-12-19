@@ -1,0 +1,67 @@
+id: records-and-privacy
+title: Health records, privacy and documentation
+category: Consent, records and privacy
+summary: >-
+  Health records a school keeps are education records under FERPA, so FERPA
+  (not HIPAA) usually governs who can see them. Parents have a right to see
+  their child's records. Nurses must still document to BON standards and keep
+  records for the periods the state retention schedule sets.
+requirements:
+  - id: ferpa
+    title: Treat school health records as FERPA education records
+    summary: >-
+      Records about a student kept by a school-employed nurse are generally
+      education records under FERPA. Share them inside the school only with
+      staff who have a legitimate educational interest, and outside the
+      school only with parent consent or a FERPA exception (such as a
+      health or safety emergency).
+    actions:
+      - Limit access to health records to staff who need them for the student's care or education.
+      - Get written parent consent before releasing records outside the district unless a FERPA exception applies.
+    applies_to: All public schools receiving federal education funds
+    frequency: Ongoing
+    citations:
+      - label: FERPA (20 U.S.C. §1232g; 34 CFR Part 99)
+        url: https://studentprivacy.ed.gov/ferpa
+      - label: Joint HHS/ED guidance on FERPA and HIPAA in schools
+        url: https://studentprivacy.ed.gov/resources/joint-guidance-application-ferpa-and-hipaa-student-health-records
+    status: review
+    last_verified: 2026-12-19
+
+  - id: parent-access
+    title: Give parents access to their child's health records
+    summary: >-
+      Texas law gives parents the right to review their child's school
+      records, including health records, and Chapter 26 lists other parental
+      rights that apply to school health services.
+    actions:
+      - Follow district procedure for parent record requests and log each request.
+    applies_to: All public schools
+    frequency: On request
+    citations:
+      - label: Tex. Educ. Code §26.004 (Access to student records)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.26.htm#26.004
+      - label: Tex. Educ. Code ch. 26 (Parental rights)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.26.htm
+    status: review
+    last_verified: 2026-12-19
+
+  - id: documentation
+    title: Document assessments, care and communication to BON standards
+    summary: >-
+      BON standards require accurate, timely documentation of assessments,
+      interventions, medication administration and communication with
+      parents and providers. Good records also support Medicaid (SHARS)
+      reimbursement where the district bills for nursing services.
+    actions:
+      - Document every health office visit, medication dose and parent contact.
+      - Keep records for the periods in the Texas State Library Local Schedule SD (school districts).
+    applies_to: All school nurses
+    frequency: Ongoing
+    citations:
+      - label: 22 TAC §217.11 (Standards of Nursing Practice)
+        url: https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-217-11
+      - label: TSLAC records retention schedules
+        url: https://www.tsl.texas.gov/slrm/recordspubs/localretention
+    status: review
+    last_verified: 2026-12-19

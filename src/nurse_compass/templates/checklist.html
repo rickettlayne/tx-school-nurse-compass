@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}My checklist | {{ site.name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>My campus checklist</h1>
+    <p class="lead">Tick off each requirement as your campus completes it this school year. Your progress is saved only in this browser on this device. Nothing is sent anywhere, and no student information belongs here.</p>
+  </div>
+  <div class="no-print btn-row">
+    <button class="btn" type="button" data-print>Print</button>
+    <button class="btn btn-quiet" type="button" id="reset-checklist">Start a new school year</button>
+  </div>
+</div>
+<p class="progress" aria-live="polite"><span id="done-count">0</span> of {{ guide.requirements | length }} complete</p>
+{% for category, topics in guide.categories() %}
+<section class="check-section">
+  <h2>{{ category }}</h2>
+  {% for t in topics %}
+  <fieldset>
+    <legend>{{ t.title }}</legend>
+    {% for r in t.requirements %}
+    <label class="check">
+      <input type="checkbox" data-check="{{ r.id }}">
+      <span>{{ r.title }} <a href="topics/{{ t.id }}.html#{{ r.id }}" class="more">details</a></span>
+    </label>
+    {% endfor %}
+  </fieldset>
+  {% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

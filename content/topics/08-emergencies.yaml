@@ -1,0 +1,171 @@
+id: emergencies
+title: Emergency medications and emergency response
+category: Emergencies and safety
+summary: >-
+  Texas schools keep or may keep stock emergency medicines (epinephrine,
+  asthma rescue medicine, opioid antagonists) and emergency equipment (AEDs,
+  bleeding control kits and, since 2025, airway clearance devices). The
+  nurse typically trains staff, manages supply and reports use to the state.
+requirements:
+  - id: epinephrine
+    title: Unassigned epinephrine, now including nasal spray (SB 1619)
+    summary: >-
+      Under Education Code Subchapter E, schools with a policy may keep
+      unassigned epinephrine and let trained staff give it to anyone
+      reasonably believed to be having anaphylaxis. SB 1619 (2025) replaced
+      "auto-injector" with "epinephrine delivery system," which includes
+      FDA-approved nasal sprays. Each use must be reported as the subchapter
+      and DSHS rules require.
+    actions:
+      - Confirm your policy and standing order cover the delivery systems you stock.
+      - Train authorized staff each year and check expiration dates monthly.
+      - Report each administration within the time and to the people that §38.209 and DSHS rules require, and notify the parent.
+    applies_to: Public, open-enrollment charter and private schools that adopt a policy
+    frequency: Annual training; report each use
+    calendar:
+      - month: 8
+        label: Epinephrine training for authorized staff; check stock and expiration dates
+    citations:
+      - label: Tex. Educ. Code §38.201–38.216
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.201
+      - label: SB 1619 enrolled text (89th Legislature)
+        url: https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01619F.htm
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: SB 1619 (2025) added nasal spray epinephrine.
+
+  - id: respiratory-distress
+    title: Unassigned asthma rescue medication
+    summary: >-
+      Schools may adopt a policy to keep unassigned medication for
+      respiratory distress (albuterol, levalbuterol or others DSHS
+      designates) and let trained staff give it. Each administration must be
+      reported to DSHS. HB 549 (2025) lets schools contract with vendors for
+      this medication and the related training.
+    actions:
+      - If your district has a policy, train staff and report every administration on the DSHS form.
+    applies_to: Schools that adopt a policy
+    frequency: Report each use
+    citations:
+      - label: Tex. Educ. Code Subchapter E, ch. 38
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.201
+      - label: DSHS required reporting of unassigned respiratory distress medication
+        url: https://www.dshs.texas.gov/texas-school-health/school-chronic-health-services/required-reporting-forms/ReportingForm-Asthma
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: opioid-antagonist
+    title: Opioid antagonist (naloxone) policy for grades 6 to 12
+    summary: >-
+      Every district must adopt and implement a policy for campuses serving
+      grades 6 to 12 that lets authorized and trained staff give an opioid
+      antagonist to a person reasonably believed to be overdosing. At least
+      one trained person must be on campus during regular school hours, the
+      policy sets how much to keep on hand, and the supply must be stored
+      securely but easy to reach.
+    actions:
+      - Confirm each grade 6 to 12 campus has a trained person present during school hours.
+      - Check naloxone supply and expiration dates.
+    applies_to: Public school districts (required for grades 6 to 12; optional for lower grades and charter or private schools)
+    frequency: Ongoing
+    citations:
+      - label: Tex. Educ. Code §38.222
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.222
+      - label: 25 TAC §40.84
+        url: https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-40-84
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: aed-cardiac-plan
+    title: AEDs, CPR certification and the cardiac emergency response plan (SB 865)
+    summary: >-
+      School nurses, assistant nurses, coaches, PE teachers, band directors,
+      cheer coaches and student athletic trainers must take part in CPR and
+      AED instruction and keep certification from a nationally recognized
+      organization. Each campus must have at least one AED, with a trained
+      employee present whenever a substantial number of students are there,
+      maintained to Health and Safety Code ch. 779 standards. SB 865 (2025)
+      turns §38.018 into a cardiac emergency
+      response plan requirement, with ongoing training and annual drills.
+      Districts must implement the plan by the first instructional day of
+      the 2027-28 school year.
+    actions:
+      - Keep your CPR/AED certification current.
+      - Help write the campus cardiac emergency response plan before the 2027-28 school year.
+      - Check that every campus AED is in service and pads and batteries are current.
+    applies_to: Public school districts; charter and private schools as stated in law
+    frequency: Ongoing; annual drills under the plan
+    deadline: Cardiac emergency response plan in place by the first instructional day of 2027-28
+    calendar:
+      - month: 8
+        label: Check AEDs and confirm CPR/AED certifications for required staff
+    citations:
+      - label: Tex. Educ. Code §22.902
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.22.htm#22.902
+      - label: Tex. Educ. Code §38.017–38.018
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.017
+      - label: SB 865 bill analysis (89th Legislature)
+        url: https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00865F.htm
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: SB 865 (2025) added the cardiac emergency response plan.
+
+  - id: airway-clearance
+    title: Airway clearance (anti-choking) device on each campus (HB 549)
+    summary: >-
+      Starting in 2025-26, districts must keep at least one noninvasive
+      airway clearance device on each campus, stored where the principal
+      decides (considering where students eat), if one can be obtained by
+      donation or with appropriated or donated funds. At least one trained
+      employee must be present wherever it is stored when many students are
+      there.
+    actions:
+      - Confirm each campus has a device and a trained employee present at meal times.
+    applies_to: Public school districts
+    frequency: Ongoing
+    citations:
+      - label: Tex. Educ. Code §38.0171
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.0171
+      - label: HB 549 enrolled text (89th Legislature)
+        url: https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00549F.htm
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: HB 549 (2025), applies beginning with the 2025-26 school year.
+
+  - id: bleeding-control
+    title: Bleeding control stations and training
+    summary: >-
+      Districts must keep bleeding control stations in easily accessible
+      campus areas chosen by the school safety and security committee. Kits
+      include tourniquets, chest seals, compression and bleeding control
+      bandages, emergency blankets, gloves, markers, scissors and
+      instructions. School peace officers, security staff, resource officers
+      and any staff reasonably expected to use a station must complete
+      approved, hands-on bleeding control training. Students in grade 7 and
+      up must be offered instruction each year.
+    actions:
+      - Check kit contents each year and replace used or expired supplies.
+      - Track which staff completed bleeding control training.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: Annual check
+    citations:
+      - label: Tex. Educ. Code §38.030
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.030
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: emergency-plan
+    title: Take part in the district emergency operations plan
+    summary: >-
+      Each district must have a multi-hazard emergency operations plan. The
+      nurse's role (triage, medical supplies, student medication during a
+      lockdown or evacuation) should be written into it.
+    actions:
+      - Keep a go-bag with emergency medications and a current list of students with health plans.
+    applies_to: Public school districts
+    frequency: Review each year
+    citations:
+      - label: Tex. Educ. Code §37.108
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.37.htm#37.108
+    status: review
+    last_verified: 2026-12-19

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "macros.html" import requirement_card %}
+{% block title %}{{ topic.title }} | {{ site.name }}{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Topics</a> / {{ topic.category }}</nav>
+<h1>{{ topic.title }}</h1>
+<p class="lead">{{ topic.summary }}</p>
+<nav class="toc" aria-label="On this page">
+  <ol>
+    {% for r in topic.requirements %}<li><a href="#{{ r.id }}">{{ r.title }}</a></li>{% endfor %}
+  </ol>
+</nav>
+{% for r in topic.requirements %}
+  {{ requirement_card(r, needs_review) }}
+{% endfor %}
+{% endblock %}

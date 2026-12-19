@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Compliance calendar | {{ site.name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>School-year compliance calendar</h1>
+    <p class="lead">Recurring deadlines from July to June. Exact dates for some state reports are announced each year, so confirm them with the agency.</p>
+  </div>
+  <button class="btn no-print" type="button" data-print>Print</button>
+</div>
+<div class="calendar">
+  {% for month, items in guide.calendar() %}
+  <section class="month">
+    <h2>{{ month }}</h2>
+    <ul>
+      {% for item, req in items %}
+      <li><a href="topics/{{ req.topic_id }}.html#{{ req.id }}">{{ item.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+<section class="notice">
+  <h2>Ongoing, every day</h2>
+  <p>Report suspected abuse within 48 hours, notify parents about lice within 48 hours, report notifiable conditions, report every use of stock epinephrine or asthma medication, and check SB 12 consent before non-emergency care.</p>
+</section>
+{% endblock %}

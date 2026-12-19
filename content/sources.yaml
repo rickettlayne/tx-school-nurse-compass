@@ -1,0 +1,55 @@
+# Official pages the law watcher checks for changes every week.
+# When one changes, the watcher opens a pull request listing it so a reviewer
+# can re-read the source and update the matching topics.
+- id: ed-22
+  title: Texas Education Code ch. 22 (medication, CPR/AED)
+  url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.22.htm
+  topics: [medication, emergencies]
+- id: ed-26
+  title: Texas Education Code ch. 26 (parental rights, SB 12)
+  url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.26.htm
+  topics: [consent-and-notice, records-and-privacy]
+- id: ed-38
+  title: Texas Education Code ch. 38 (health and safety)
+  url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm
+  topics: [immunizations, medication, chronic-conditions, emergencies, concussion, communicable-disease, abuse-and-mental-health, school-health-program]
+- id: hs-36
+  title: Health and Safety Code ch. 36 (vision and hearing)
+  url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.36.htm
+  topics: [screenings]
+- id: hs-37
+  title: Health and Safety Code ch. 37 (spinal screening)
+  url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.37.htm
+  topics: [screenings]
+- id: hs-95
+  title: Health and Safety Code ch. 95 (type 2 diabetes risk)
+  url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.95.htm
+  topics: [screenings]
+- id: hs-168
+  title: Health and Safety Code ch. 168 (students with diabetes)
+  url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.168.htm
+  topics: [chronic-conditions]
+- id: fa-261
+  title: Family Code ch. 261 (abuse reporting)
+  url: https://statutes.capitol.texas.gov/Docs/FA/htm/FA.261.htm
+  topics: [abuse-and-mental-health]
+- id: bon-position-statements
+  title: Texas BON position statements
+  url: https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html
+  topics: [scope-of-practice]
+- id: tea-sb12
+  title: TEA updated SB 12 guidance
+  url: https://tea.texas.gov/about-tea/news-and-multimedia/correspondence/taa-letters/updated-sb-12-guidance-required-parental-rights-form-and-right-to-health-related-services-information
+  topics: [consent-and-notice]
+- id: dshs-exemptions
+  title: DSHS immunization exemptions
+  url: https://www.dshs.texas.gov/immunizations/school/exemptions
+  topics: [immunizations]
+- id: dshs-vhss-updates
+  title: DSHS vision, hearing and spinal screening updates
+  url: https://www.dshs.texas.gov/vhss-vision-hearing-and-spinal-screening/updates-and-announcements
+  topics: [screenings]
+- id: dshs-vhss-schedule
+  title: DSHS screening schedule
+  url: https://www.dshs.texas.gov/vhss-vision-hearing-and-spinal-screening/vhss-screening-schedule
+  topics: [screenings]

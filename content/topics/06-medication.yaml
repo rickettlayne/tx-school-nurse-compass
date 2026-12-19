@@ -1,0 +1,110 @@
+id: medication
+title: Medication administration
+category: Medications and chronic conditions
+summary: >-
+  Schools may give medication only with a parent's written request and from a
+  properly labeled container. Since September 1, 2025 (SB 920), district
+  policy may let staff give over-the-counter medicine without a provider's
+  order if the parent asks in writing. Students may carry asthma and
+  anaphylaxis medicine with written authorization. Staff may not recommend
+  psychotropic drugs.
+requirements:
+  - id: med-written-request
+    title: Give prescription medication only with a written parent request and proper labeling
+    summary: >-
+      Immunity for school staff who give prescription medication depends on
+      a written request from the parent or guardian, and on giving the
+      medicine from the original, properly labeled container or a properly
+      labeled unit-dose container filled by an RN or other qualified
+      employee. Nurses must also meet BON standards for verifying orders.
+    actions:
+      - Keep a signed parent request and a current order for every prescription on file.
+      - Accept medication only in its original, pharmacy-labeled container.
+      - Document every dose given, refused or missed.
+    applies_to: Public school districts, open-enrollment charter and private schools
+    frequency: Each medication; renew requests each school year
+    citations:
+      - label: Tex. Educ. Code §22.052
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.22.htm#22.052
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: med-otc
+    title: Over-the-counter medicine with parent request, if district policy allows (SB 920)
+    summary: >-
+      District or school policy may allow employees, including nurses, to
+      give nonprescription medication without an order from the student's
+      health care provider when the parent has asked in writing, the
+      medicine is unexpired and in what appears to be its original labeled
+      container, and the dose follows the label. Without such a policy, use
+      your existing standing orders and protocols.
+    actions:
+      - Find out whether your board adopted an SB 920 policy and what it covers.
+      - Check the label dose against the student's age and weight before each dose.
+    applies_to: Public school districts, open-enrollment charter and private schools
+    frequency: Each medication
+    citations:
+      - label: Tex. Educ. Code §22.052(a-1)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.22.htm#22.052
+      - label: SB 920 enrolled text (89th Legislature)
+        url: https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00920F.htm
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: SB 920 (2025), effective Sept. 1, 2025.
+
+  - id: med-self-carry
+    title: Let students carry asthma and anaphylaxis medicine when authorized
+    summary: >-
+      A student may carry and use prescribed asthma or anaphylaxis medicine
+      on school property and at school events when the parent gives signed
+      written authorization, the prescriber gives a signed statement (the
+      diagnosis, medicine, dose, when to use it and the prescription period),
+      and the student has shown the prescriber, and the school nurse if one
+      is available, that they can use it. Keep the prescriber's statement in
+      the nurse's office.
+    actions:
+      - Keep the written authorization on file and confirm the student's technique.
+    applies_to: All public schools
+    frequency: Each school year
+    citations:
+      - label: Tex. Educ. Code §38.015
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.015
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: med-psychotropic
+    title: Do not recommend psychotropic drugs
+    summary: >-
+      District employees may not recommend that a student use a
+      psychotropic drug, suggest a particular diagnosis, or exclude a
+      student because a parent refused psychotropic medication or a
+      psychiatric evaluation. A Texas-licensed RN employed by or contracted
+      with the district may recommend that the child be evaluated by a
+      physician or mental health professional.
+    actions:
+      - Frame behavior concerns as observations and refer to a licensed provider.
+    applies_to: All public school employees
+    frequency: Ongoing
+    citations:
+      - label: Tex. Educ. Code §38.016
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.016
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: med-phone-exception
+    title: Know the medical exception to the phone ban (HB 1481)
+    summary: >-
+      Districts must ban or store personal communication devices during the
+      school day, but a student may use one under a directive from a
+      Texas-licensed physician given to the principal (for example a
+      continuous glucose monitor app), or when an IEP, ARD or 504 committee
+      requires it.
+    actions:
+      - Help families route physician directives to the principal and note them in the health plan.
+    applies_to: Public school districts and open-enrollment charter schools
+    frequency: As needed
+    citations:
+      - label: TEA 89th Legislature FAQ (June 2026)
+        url: https://tea.texas.gov/about-tea/government-relations-and-legal/government-relations/89thlege-faqs-june-2026.pdf
+    status: verified
+    last_verified: 2026-12-19

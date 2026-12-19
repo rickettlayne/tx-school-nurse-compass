@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Law changes | {{ site.name }}{% endblock %}
+{% block content %}
+<h1>Law and guidance changes</h1>
+<p class="lead">Changes to laws, rules and agency guidance that affected this guide, newest first.</p>
+<ol class="timeline">
+  {% for c in guide.changes %}
+  <li>
+    <time datetime="{{ c.date.isoformat() }}">{{ c.date | longdate }}</time>
+    <span class="badge">{{ c.source }}</span>
+    <h2>{{ c.title }}</h2>
+    <p>{{ c.summary }}</p>
+    <p class="tags">
+      {% for tid in c.topics %}<a href="topics/{{ tid }}.html">{{ guide.topic(tid).title }}</a>{% endfor %}
+    </p>
+  </li>
+  {% endfor %}
+</ol>
+{% endblock %}

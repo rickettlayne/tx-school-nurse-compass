@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Texas School Nurse Compass">
+  <circle cx="32" cy="32" r="30" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="25" fill="#0d5c63"/>
+  <g fill="#ffffff">
+    <rect x="31" y="9" width="2" height="6" rx="1"/>
+    <rect x="31" y="49" width="2" height="6" rx="1"/>
+    <rect x="9" y="31" width="6" height="2" rx="1"/>
+    <rect x="49" y="31" width="6" height="2" rx="1"/>
+  </g>
+  <path d="M32 17 L37 32 L32 47 L27 32 Z" fill="#f2b84b"/>
+  <path d="M32 17 L37 32 L27 32 Z" fill="#ffffff"/>
+  <circle cx="32" cy="32" r="3" fill="#0d5c63" stroke="#ffffff" stroke-width="1.5"/>
+</svg>

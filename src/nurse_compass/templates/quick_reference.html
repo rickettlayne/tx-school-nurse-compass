@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Quick reference | {{ site.name }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Nurse quick reference</h1>
+    <p class="lead">Every requirement on one page. Print it or save it as a PDF for the health office.</p>
+  </div>
+  <button class="btn no-print" type="button" data-print>Print / save as PDF</button>
+</div>
+<p class="print-only">{{ site.name }} &middot; reviewed {{ site.content_reviewed | longdate }} &middot; not legal advice; confirm with cited sources.</p>
+{% for category, topics in guide.categories() %}
+<section class="qr-section">
+  <h2>{{ category }}</h2>
+  {% for t in topics %}
+  <h3><a href="topics/{{ t.id }}.html">{{ t.title }}</a></h3>
+  <table class="qr">
+    <thead><tr><th>Requirement</th><th>Key action</th><th>When</th><th>Source</th></tr></thead>
+    <tbody>
+      {% for r in t.requirements %}
+      <tr>
+        <td><a href="topics/{{ t.id }}.html#{{ r.id }}">{{ r.title }}</a>{% if r.id in needs_review %} <span class="badge badge-review">Review</span>{% endif %}</td>
+        <td>{{ r.actions[0] }}</td>
+        <td>{{ r.deadline or r.frequency }}</td>
+        <td>{{ r.citations[0].label }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endfor %}
+</section>
+{% endfor %}
+{% endblock %}

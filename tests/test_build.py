@@ -1,0 +1,35 @@
+import datetime as dt
+
+from nurse_compass.build import build_site
+from nurse_compass.loader import DEFAULT_CONTENT_DIR, load_guide
+
+
+def test_build_writes_every_page(tmp_path):
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    out = tmp_path / "site"
+    pages = build_site(guide, out, today=dt.date(2026, 12, 19))
+    assert (out / "index.html").exists()
+    assert (out / "assets" / "style.css").exists()
+    assert (out / "assets" / "search-index.js").read_text().startswith("window.SEARCH_INDEX")
+    assert len(pages) == 6 + len(guide.topics)
+    for topic in guide.topics:
+        html = (out / "topics" / f"{topic.id}.html").read_text()
+        for req in topic.requirements:
+            assert f'id="{req.id}"' in html
+
+
+def test_pages_link_assets_relative_to_their_folder(tmp_path):
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    build_site(guide, tmp_path, today=dt.date(2026, 12, 19))
+    assert 'href="assets/style.css"' in (tmp_path / "index.html").read_text()
+    topic_html = (tmp_path / "topics" / f"{guide.topics[0].id}.html").read_text()
+    assert 'href="../assets/style.css"' in topic_html
+
+
+def test_html_is_escaped(tmp_path):
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    guide.topics[0].requirements[0].title = "<script>alert(1)</script>"
+    build_site(guide, tmp_path, today=dt.date(2026, 12, 19))
+    html = (tmp_path / "topics" / f"{guide.topics[0].id}.html").read_text()
+    assert "<script>alert(1)</script>" not in html
+    assert "&lt;script&gt;" in html

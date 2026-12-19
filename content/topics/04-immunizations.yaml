@@ -1,0 +1,103 @@
+id: immunizations
+title: Immunizations and exemptions
+category: Screenings and immunizations
+summary: >-
+  Students must show the vaccines DSHS requires (or a valid exemption) to
+  attend. The nurse usually reviews records, manages provisional enrollment,
+  keeps exemption affidavits, excludes students during outbreaks when
+  directed, and completes the annual state immunization report.
+requirements:
+  - id: imm-requirements
+    title: Verify each student meets DSHS vaccine requirements
+    summary: >-
+      DSHS sets the required vaccines and doses by grade (for example
+      DTaP/Tdap, polio, MMR, hepatitis A and B, varicella and meningococcal,
+      with Tdap and MenACWY due by 7th grade). Check records at enrollment
+      and when students move into grades with new requirements.
+    actions:
+      - Use the current DSHS "Texas Minimum State Vaccine Requirements" chart for the school year.
+      - Review records of new enrollees and students entering 7th grade first.
+    applies_to: All public and private school students in Texas
+    frequency: At enrollment and each school year
+    calendar:
+      - month: 8
+        label: Review immunization records for new enrollees and 7th graders
+    citations:
+      - label: Tex. Educ. Code §38.001
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.001
+      - label: 25 TAC §97.63–97.64 (Required vaccinations)
+        url: https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-97-64
+      - label: DSHS school and child care immunization requirements
+        url: https://www.dshs.texas.gov/immunizations/school
+    status: review
+    last_verified: 2026-12-19
+
+  - id: imm-provisional
+    title: Manage provisional enrollment (30 days)
+    summary: >-
+      A student who has received at least one dose of each required vaccine
+      and is on schedule to finish may be enrolled provisionally. Transfer
+      students can be enrolled provisionally for 30 days while records are
+      obtained. Students who do not meet the conditions must be excluded.
+    actions:
+      - Track each provisional enrollment and its due date.
+      - Exclude the student when the provisional period ends without proof.
+    applies_to: All public and private schools
+    frequency: Ongoing
+    citations:
+      - label: 25 TAC §97.66 (Provisional enrollment)
+        url: https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-97-66
+      - label: DSHS exemptions and provisional enrollment
+        url: https://www.dshs.texas.gov/immunizations/school/exemptions
+    status: verified
+    last_verified: 2026-12-19
+
+  - id: imm-exemptions
+    title: Accept only valid medical and conscientious exemptions
+    summary: >-
+      Conscientious exemptions need the official DSHS affidavit, completed
+      and notarized. Since September 1, 2025 (HB 1586) families can download
+      the blank affidavit from the DSHS website instead of ordering it. It is
+      valid for two years from the notary date. Medical exemptions must be
+      signed by a U.S.-licensed MD or DO and are valid one year unless they
+      state a lifelong condition. Exempt students may be excluded during an
+      outbreak or emergency.
+    actions:
+      - Reject altered or photocopied-and-modified affidavits and those not notarized.
+      - Calendar the expiration of every exemption on file.
+      - Keep a list of exempt students ready in case the health authority declares an outbreak.
+    applies_to: All public and private schools
+    frequency: Ongoing; exemptions expire after 1 or 2 years
+    citations:
+      - label: Tex. Health & Safety Code §161.0041
+        url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.161.htm#161.0041
+      - label: 25 TAC §97.62 (Exclusions from compliance)
+        url: https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-97-62
+      - label: DSHS Texas immunization exemptions
+        url: https://www.dshs.texas.gov/immunizations/school/exemptions
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: HB 1586 (2025) made the conscientious exemption affidavit downloadable starting Sept. 1, 2025.
+
+  - id: imm-annual-report
+    title: Submit the annual immunization status report to DSHS
+    summary: >-
+      Schools report student immunization and exemption status to DSHS each
+      year and must allow DSHS or local health department audits of records.
+      DSHS announces the reporting window and due date each fall.
+    actions:
+      - Watch for the DSHS reporting announcement in early fall.
+      - Keep records audit-ready all year.
+    applies_to: All public and private schools
+    frequency: Annual
+    deadline: Fall; DSHS sets the date each year
+    calendar:
+      - month: 10
+        label: Submit the DSHS annual immunization status report (check this year's due date)
+    citations:
+      - label: 25 TAC §97.71 (Reporting and recordkeeping)
+        url: https://www.law.cornell.edu/regulations/texas/25-Tex-Admin-Code-SS-97-71
+      - label: DSHS school immunization reporting
+        url: https://www.dshs.texas.gov/immunizations/school
+    status: review
+    last_verified: 2026-12-19

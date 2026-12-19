@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}About | {{ site.name }}{% endblock %}
+{% block content %}
+<h1>About this guide</h1>
+<div class="prose">
+  <p>{{ site.name }} collects the legal responsibilities of Texas public school nurses in one place, written in plain language with a link to the law, rule or agency guidance behind every item.</p>
+
+  <h2>How to read the badges</h2>
+  <p><span class="badge badge-ok">Verified</span> means the item was checked against the cited official source on the date shown.
+     <span class="badge badge-review">Needs review</span> means the summary still needs to be confirmed word for word against the source, or it has not been re-checked in the last {{ site.review_after_days }} days.</p>
+
+  <h2>How it stays current</h2>
+  <p>Every week an automated law watcher checks {{ guide.sources | length }} official pages (Texas statutes, DSHS, TEA and the Board of Nursing). When one changes, it opens a review request so a person can re-read the source and update the affected topics. After each legislative session, every topic is re-verified.</p>
+
+  <h2>Watched sources</h2>
+  <ul>
+    {% for s in guide.sources %}<li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.title }}</a></li>{% endfor %}
+  </ul>
+
+  <h2>Limits</h2>
+  <p>This guide is not legal advice and does not replace district policy, legal counsel, the Texas Board of Nursing, or physician standing orders. It covers state and federal requirements; your district may add more. It stores no student information.</p>
+</div>
+{% endblock %}

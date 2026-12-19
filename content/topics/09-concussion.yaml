@@ -1,0 +1,47 @@
+id: concussion
+title: Concussions
+category: Emergencies and safety
+summary: >-
+  Texas has long required concussion oversight for school athletics. SB 2398
+  (2025) adds a concussion policy for all school activities, not just
+  sports, and a TEA form listing academic accommodations districts may
+  offer while a student recovers.
+requirements:
+  - id: concussion-athletics
+    title: Athletics concussion oversight and return-to-play
+    summary: >-
+      Districts with athletics must have a concussion oversight team and a
+      return-to-play protocol. A student athlete suspected of a concussion
+      is removed from play and may return only after the protocol is
+      completed and a physician clears the student.
+    actions:
+      - Coordinate with athletic trainers and coaches on removal and return-to-play documentation.
+    applies_to: Public school districts and charter schools with athletics
+    frequency: Ongoing
+    citations:
+      - label: Tex. Educ. Code ch. 38, Subchapter D (§38.151–38.160)
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.151
+    status: review
+    last_verified: 2026-12-19
+
+  - id: concussion-all-activities
+    title: Concussion response for all school activities (SB 2398)
+    summary: >-
+      Each district must adopt a policy for concussions suspected during any
+      school activity. A student must be removed from the activity
+      immediately, the parent notified, and the student may return only
+      after the requirements of §38.157(a) are met. TEA publishes a list and
+      form of nonmedical academic accommodations that districts may offer.
+    actions:
+      - Remove the student, notify the parent and document the event.
+      - Share the TEA accommodations form with families when a concussion is diagnosed, if the district offers accommodations.
+    applies_to: Public school districts
+    frequency: Ongoing
+    citations:
+      - label: Tex. Educ. Code §38.0051 and §38.171–38.173
+        url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.0051
+      - label: SB 2398 bill analysis (89th Legislature)
+        url: https://capitol.texas.gov/tlodocs/89R/analysis/html/SB02398F.htm
+    status: verified
+    last_verified: 2026-12-19
+    recent_change: SB 2398 (2025), applies beginning with the 2025-26 school year.
