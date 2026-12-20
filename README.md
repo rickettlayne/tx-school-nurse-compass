@@ -16,12 +16,20 @@ printable guide, and it is built to be kept current as laws change.
 | **Topics** | 12 topics and 48 requirements: scope of practice, SB 12 consent, records and FERPA, immunizations, screenings, medication, diabetes, seizures, allergies, emergency medicines and AEDs, concussions, communicable disease and lice, abuse reporting, SHAC. |
 | **Quick reference** | Every requirement on one printable page for the health office. |
 | **Calendar** | Recurring deadlines from July to June (screenings, state reports, trainings). |
+| **For families** | A plain-language family health guide in 8 languages (English, Spanish, Vietnamese, Arabic, Urdu, Chinese, Hindi, Telugu), printable as a handout. Arabic and Urdu display right to left. |
 | **My checklist** | Tick off requirements for your campus this year. Saved only in your browser. |
 | **Law changes** | What changed and when (for example the 2025 laws SB 12, SB 920, SB 1619, SB 865, HB 549, SB 2398). |
 
 Each requirement shows who it applies to, how often, any deadline, what to do, links to the statute, rule or
 agency guidance, and a badge: **Verified** (checked against the source on the date shown) or **Needs review**
 (still needs a word-for-word check, or not re-checked in the last year).
+
+## Family guide translations
+
+The family guide lives in [`content/family/`](content/family), one file per language, with English (`en.yaml`) as the
+source. The non-English versions were translated with AI and show a "not yet reviewed" note until a native speaker
+checks them and sets `reviewed: true`. To add a language, copy `es.yaml`, translate it, and set `code`, `name`, and
+`dir` (`rtl` for right-to-left scripts). The tests check that every language has the same sections as English.
 
 ## How it stays current
 

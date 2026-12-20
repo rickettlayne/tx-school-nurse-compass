@@ -164,6 +164,7 @@ class Guide:
     topics: list[Topic]
     changes: list[Change]
     sources: list[Source]
+    family: list["FamilyGuide"] = field(default_factory=list)
 
     @property
     def requirements(self) -> list[Requirement]:
@@ -189,3 +190,53 @@ class Guide:
                 by_month[item.month].append((item, req))
         school_year = list(range(7, 13)) + list(range(1, 7))
         return [(MONTHS[m - 1], by_month[m]) for m in school_year if by_month[m]]
+
+
+@dataclass
+class FamilySection:
+    id: str
+    title: str
+    items: list[str]
+
+
+@dataclass
+class FamilyGuide:
+    """The plain-language family guide in one language."""
+
+    code: str
+    name: str
+    english_name: str
+    dir: str
+    reviewed: bool
+    ui: dict
+    sections: list[FamilySection]
+
+    UI_KEYS = ("title", "intro", "languages", "print", "translation_note", "ask_nurse", "disclaimer")
+
+    @classmethod
+    def from_dict(cls, data: dict) -> "FamilyGuide":
+        where = f"family guide '{data.get('code', '?')}'"
+        direction = data.get("dir", "ltr")
+        if direction not in ("ltr", "rtl"):
+            raise ContentError(f"{where}: dir must be ltr or rtl")
+        ui = _require(data, "ui", where)
+        for key in cls.UI_KEYS:
+            if key not in ui:
+                raise ContentError(f"{where}: ui is missing '{key}'")
+        sections = [
+            FamilySection(
+                id=_check_id(_require(s, "id", where), where),
+                title=_require(s, "title", where),
+                items=list(_require(s, "items", where)),
+            )
+            for s in _require(data, "sections", where)
+        ]
+        return cls(
+            code=_require(data, "code", where),
+            name=_require(data, "name", where),
+            english_name=_require(data, "english_name", where),
+            dir=direction,
+            reviewed=bool(data.get("reviewed", False)),
+            ui=ui,
+            sections=sections,
+        )

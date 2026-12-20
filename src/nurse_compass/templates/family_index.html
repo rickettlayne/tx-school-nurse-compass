@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Family health guide | {{ site.name }}{% endblock %}
+{% block content %}
+<h1>Family health guide</h1>
+<p class="lead">A short, plain-language guide for parents and guardians about health at school: vaccines, permission forms, medicine, screenings and when to keep a child home. Choose a language. Each page prints on its own as a handout.</p>
+<div class="lang-grid">
+  {% for f in guide.family %}
+  <a class="lang-card" href="{{ f.code }}.html" lang="{{ f.code }}" dir="{{ f.dir }}">
+    <strong>{{ f.name }}</strong>
+    <span lang="en" dir="ltr">{{ f.english_name }}{% if not f.reviewed %} &middot; translation not yet reviewed{% endif %}</span>
+  </a>
+  {% endfor %}
+</div>
+<section class="notice">
+  <p>Translations were prepared with AI and are labeled until a native speaker reviews them. Families always have the right to free interpretation and translated forms from their school.</p>
+</section>
+{% endblock %}

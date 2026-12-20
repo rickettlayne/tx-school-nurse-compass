@@ -11,7 +11,7 @@ def test_build_writes_every_page(tmp_path):
     assert (out / "index.html").exists()
     assert (out / "assets" / "style.css").exists()
     assert (out / "assets" / "search-index.js").read_text().startswith("window.SEARCH_INDEX")
-    assert len(pages) == 6 + len(guide.topics)
+    assert len(pages) == 6 + 1 + len(guide.family) + len(guide.topics)
     for topic in guide.topics:
         html = (out / "topics" / f"{topic.id}.html").read_text()
         for req in topic.requirements:
@@ -33,3 +33,15 @@ def test_html_is_escaped(tmp_path):
     html = (tmp_path / "topics" / f"{guide.topics[0].id}.html").read_text()
     assert "<script>alert(1)</script>" not in html
     assert "&lt;script&gt;" in html
+
+
+def test_family_pages_have_language_and_direction(tmp_path):
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    build_site(guide, tmp_path, today=dt.date(2026, 12, 19))
+    assert (tmp_path / "family" / "index.html").exists()
+    for fam in guide.family:
+        html = (tmp_path / "family" / f"{fam.code}.html").read_text(encoding="utf-8")
+        assert f'<html lang="{fam.code}">' in html
+        assert f'dir="{fam.dir}"' in html
+        for section in fam.sections:
+            assert f'id="{section.id}"' in html

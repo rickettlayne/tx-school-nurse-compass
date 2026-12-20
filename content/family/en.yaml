@@ -1,0 +1,73 @@
+# English is the source for every translation. When you change a section here,
+# update the same section id in every other language file and set its
+# "reviewed" to false until a native speaker checks it.
+code: en
+name: English
+english_name: English
+dir: ltr
+reviewed: true
+ui:
+  title: Family health guide
+  intro: What families of Texas public school students need to know about health at school.
+  languages: Languages
+  print: Print this page
+  translation_note: ""
+  ask_nurse: Questions? Call or visit your school nurse.
+  disclaimer: This is general information, not medical or legal advice. Your school district's forms and rules may add to it.
+sections:
+  - id: before-school
+    title: Before school starts
+    items:
+      - Your child must have the vaccines Texas requires, or a valid exemption, to attend school.
+      - A medical exemption must be signed by a U.S. doctor (MD or DO). It lasts one year unless it says the condition is lifelong.
+      - A personal-belief exemption uses the official Texas DSHS form. You can download it from the DSHS website. It must be notarized and lasts two years.
+      - Students moving from another school may attend for up to 30 days while their vaccine records arrive.
+      - Tell the school about any food allergy or health condition when you enroll.
+  - id: consent
+    title: Your permission for health care at school
+    items:
+      - Each year the school asks which health services you allow. Please return the form.
+      - Health care services (for example nurse treatment beyond first aid) need your permission first.
+      - First aid is given unless you say no in writing.
+      - In an emergency, the school will always help your child and then contact you.
+      - You can change your choices at any time by telling the school in writing.
+  - id: medicine
+    title: Medicine at school
+    items:
+      - Bring medicine in its original pharmacy or store container with the label on it.
+      - Fill out the school's written medicine request form. The school cannot give medicine without it.
+      - Your child may carry an asthma inhaler or epinephrine (EpiPen or nasal spray) if you and the doctor sign the school's forms.
+      - Ask the nurse which over-the-counter medicines your school can give with your written permission.
+  - id: health-plans
+    title: Diabetes, seizures, allergies and other conditions
+    items:
+      - "Diabetes: bring the diabetes plan from your child's doctor. The nurse will make a school health plan and train staff."
+      - "Seizures: you may give the school a seizure plan, filled out with your child's doctor on the Texas form."
+      - "Allergies: ask the nurse for an allergy action plan, and bring any emergency medicine."
+      - If your child needs a phone for a medical device (such as a glucose monitor), a Texas doctor must send a note to the principal.
+      - If a health condition affects learning, you can ask the school about a Section 504 plan.
+  - id: screenings
+    title: Health screenings
+    items:
+      - "Vision and hearing: children who are 4, kindergarten, grades 1, 3, 5 and 7, and all new students."
+      - "Spine: girls in grades 5 and 7, boys in grade 8."
+      - "Skin check for diabetes risk: grades 1, 3, 5 and 7 in some parts of Texas."
+      - The school will ask for your permission. If your child does not pass, you will get a letter. Please take your child to a doctor.
+  - id: stay-home
+    title: When to keep your child home
+    items:
+      - Keep your child home with a fever until it has been gone for 24 hours without fever medicine.
+      - Keep your child home with vomiting, diarrhea, or a contagious illness such as flu, strep throat, chickenpox or pink eye, until the doctor or nurse says it is safe.
+      - The school may send a sick child home and will tell you when they can return.
+      - If your child has head lice, the school will tell you within 48 hours.
+  - id: injuries
+    title: Injuries and head bumps
+    items:
+      - If a head injury (concussion) is suspected, your child will be stopped from the activity and you will be contacted.
+      - Your child can return to sports or activities only after the school's return steps, including a doctor's approval.
+  - id: rights
+    title: Your rights
+    items:
+      - You can ask to see your child's school health records.
+      - You have the right to information in a language you understand. Ask the school for an interpreter or translated forms; it is free.
+      - School health information is kept private and shared only with staff who need it to care for your child.

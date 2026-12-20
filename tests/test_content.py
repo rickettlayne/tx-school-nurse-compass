@@ -96,3 +96,19 @@ def test_rejects_change_for_unknown_topic(tmp_path):
     changes = "- {date: 2026-01-01, source: X, title: T, summary: S, topics: [nope]}\n"
     with pytest.raises(ContentError, match="unknown topic"):
         load_guide(_write(tmp_path, GOOD_TOPIC, changes=changes))
+
+
+def test_family_translations_match_english(guide):
+    english = guide.family[0]
+    assert english.code == "en"
+    for fam in guide.family:
+        assert [s.id for s in fam.sections] == [s.id for s in english.sections], fam.code
+        for mine, src in zip(fam.sections, english.sections):
+            assert len(mine.items) == len(src.items), (fam.code, mine.id)
+        if fam.code != "en" and not fam.reviewed:
+            assert fam.ui["translation_note"], f"{fam.code} needs a not-yet-reviewed note"
+
+
+def test_right_to_left_languages(guide):
+    rtl = {f.code for f in guide.family if f.dir == "rtl"}
+    assert {"ar", "ur"} <= rtl

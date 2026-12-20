@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ fam.code if fam else 'en' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,7 +11,7 @@
 </head>
 <body data-root="{{ root }}">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header" lang="en">
     <div class="wrap header-row">
       <a class="brand" href="{{ root }}index.html">
         <img src="{{ root }}assets/icon.svg" alt="" width="32" height="32">
@@ -22,6 +22,7 @@
         <a href="{{ root }}quick-reference.html" {% if page == 'quick' %}aria-current="page"{% endif %}>Quick reference</a>
         <a href="{{ root }}calendar.html" {% if page == 'calendar' %}aria-current="page"{% endif %}>Calendar</a>
         <a href="{{ root }}checklist.html" {% if page == 'checklist' %}aria-current="page"{% endif %}>My checklist</a>
+        <a href="{{ root }}family/index.html" {% if page == 'family' %}aria-current="page"{% endif %}>For families</a>
         <a href="{{ root }}changes.html" {% if page == 'changes' %}aria-current="page"{% endif %}>Law changes</a>
         <a href="{{ root }}about.html" {% if page == 'about' %}aria-current="page"{% endif %}>About</a>
       </nav>
@@ -30,7 +31,7 @@
   <main id="main" class="wrap">
     {% block content %}{% endblock %}
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer" lang="en">
     <div class="wrap">
       <p><strong>Not legal advice.</strong> This guide summarizes public laws, rules and agency guidance for convenience.
         Always confirm with the cited source, your district's policies and legal counsel, and your supervising physician's standing orders.</p>

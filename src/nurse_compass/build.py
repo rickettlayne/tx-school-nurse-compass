@@ -45,6 +45,7 @@ def build_site(guide: Guide, out_dir: Path, today: dt.date | None = None) -> lis
     if out_dir.exists():
         shutil.rmtree(out_dir)
     (out_dir / "topics").mkdir(parents=True)
+    (out_dir / "family").mkdir()
     shutil.copytree(PACKAGE_DIR / "static", out_dir / "assets")
 
     env = make_env()
@@ -66,6 +67,12 @@ def build_site(guide: Guide, out_dir: Path, today: dt.date | None = None) -> lis
         ("changes.html", "changes.html", {"root": "", "page": "changes"}),
         ("about.html", "about.html", {"root": "", "page": "about"}),
     ]
+    if guide.family:
+        pages.append(("family/index.html", "family_index.html", {"root": "../", "page": "family"}))
+        for fam in guide.family:
+            pages.append(
+                (f"family/{fam.code}.html", "family.html", {"root": "../", "page": "family", "fam": fam})
+            )
     for topic in guide.topics:
         pages.append(
             (f"topics/{topic.id}.html", "topic.html", {"root": "../", "page": "topic", "topic": topic})

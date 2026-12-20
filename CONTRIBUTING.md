@@ -17,6 +17,12 @@ guidance changes. No programming is required, only editing text files.
 5. Commit those edits to the same pull request, check that the tests pass, and merge. The website updates
    itself within a few minutes.
 
+## Updating the family guide
+
+When a law change affects families (vaccines, forms, screenings, medicine, illness rules), edit
+`content/family/en.yaml` first, then the same section in every other language file, and set `reviewed: false`
+in each language you could not have checked by a native speaker.
+
 ## After each legislative session
 
 The Texas Legislature meets in odd-numbered years (the 90th Legislature starts January 2027), and most new

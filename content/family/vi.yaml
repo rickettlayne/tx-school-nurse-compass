@@ -1,0 +1,70 @@
+code: vi
+name: Tiếng Việt
+english_name: Vietnamese
+dir: ltr
+reviewed: false
+ui:
+  title: Hướng dẫn sức khỏe cho gia đình
+  intro: Những điều gia đình có con học trường công lập Texas cần biết về sức khỏe ở trường.
+  languages: Ngôn ngữ
+  print: In trang này
+  translation_note: Bản dịch này được chuẩn bị bằng trí tuệ nhân tạo và chưa được người bản ngữ kiểm tra. Nếu có điều gì chưa rõ, xin hỏi y tá của trường.
+  ask_nurse: Có câu hỏi? Hãy gọi điện hoặc đến gặp y tá của trường.
+  disclaimer: Đây là thông tin chung, không phải lời khuyên y tế hay pháp lý. Mẫu đơn và quy định của học khu có thể có thêm yêu cầu.
+sections:
+  - id: before-school
+    title: Trước khi năm học bắt đầu
+    items:
+      - Con quý vị phải tiêm đủ các loại vắc-xin mà Texas yêu cầu, hoặc có giấy miễn trừ hợp lệ, mới được đi học.
+      - Giấy miễn trừ y tế phải do bác sĩ tại Hoa Kỳ (MD hoặc DO) ký. Giấy có hiệu lực một năm, trừ khi ghi rõ tình trạng bệnh là suốt đời.
+      - Giấy miễn trừ vì niềm tin cá nhân phải dùng mẫu chính thức của DSHS Texas. Quý vị có thể tải mẫu này từ trang web của DSHS. Mẫu phải được công chứng và có hiệu lực hai năm.
+      - Học sinh chuyển từ trường khác có thể đi học tối đa 30 ngày trong khi chờ hồ sơ vắc-xin được gửi đến.
+      - Hãy báo cho trường biết về bất kỳ dị ứng thực phẩm hay bệnh lý nào khi ghi danh.
+  - id: consent
+    title: Sự đồng ý của quý vị cho việc chăm sóc sức khỏe tại trường
+    items:
+      - Mỗi năm, trường sẽ hỏi quý vị cho phép những dịch vụ sức khỏe nào. Xin vui lòng gửi lại mẫu đơn.
+      - Các dịch vụ chăm sóc sức khỏe (ví dụ y tá điều trị ngoài sơ cứu) cần có sự đồng ý của quý vị trước.
+      - Trường sẽ sơ cứu cho con quý vị, trừ khi quý vị từ chối bằng văn bản.
+      - Trong trường hợp khẩn cấp, trường luôn giúp đỡ con quý vị rồi sau đó liên lạc với quý vị.
+      - Quý vị có thể thay đổi lựa chọn bất cứ lúc nào bằng cách báo cho trường bằng văn bản.
+  - id: medicine
+    title: Thuốc men tại trường
+    items:
+      - Hãy mang thuốc đựng trong hộp gốc của nhà thuốc hoặc cửa hàng, còn nguyên nhãn.
+      - Điền mẫu đơn yêu cầu cho uống thuốc của trường. Trường không thể cho uống thuốc nếu không có mẫu đơn này.
+      - Con quý vị có thể tự mang theo ống hít trị suyễn hoặc epinephrine (EpiPen hoặc thuốc xịt mũi) nếu quý vị và bác sĩ ký các mẫu đơn của trường.
+      - Hãy hỏi y tá xem trường có thể cho uống những loại thuốc không cần toa nào khi có sự đồng ý bằng văn bản của quý vị.
+  - id: health-plans
+    title: Tiểu đường, động kinh, dị ứng và các bệnh lý khác
+    items:
+      - "Tiểu đường: hãy mang kế hoạch điều trị tiểu đường của bác sĩ. Y tá sẽ lập kế hoạch sức khỏe tại trường và huấn luyện nhân viên."
+      - "Động kinh: quý vị có thể nộp cho trường kế hoạch điều trị động kinh, điền cùng bác sĩ của con quý vị theo mẫu của Texas."
+      - "Dị ứng: hãy xin y tá kế hoạch hành động cho dị ứng, và mang theo thuốc cấp cứu nếu có."
+      - Nếu con quý vị cần điện thoại cho thiết bị y tế (như máy đo đường huyết), bác sĩ tại Texas phải gửi giấy cho hiệu trưởng.
+      - Nếu bệnh lý ảnh hưởng đến việc học, quý vị có thể hỏi trường về kế hoạch Section 504.
+  - id: screenings
+    title: Khám sàng lọc sức khỏe
+    items:
+      - "Thị lực và thính lực: trẻ 4 tuổi, mẫu giáo, lớp 1, 3, 5 và 7, và tất cả học sinh mới."
+      - "Cột sống: học sinh nữ lớp 5 và lớp 7, học sinh nam lớp 8."
+      - "Kiểm tra da về nguy cơ tiểu đường: lớp 1, 3, 5 và 7 tại một số vùng ở Texas."
+      - Trường sẽ xin sự đồng ý của quý vị. Nếu con quý vị không đạt, quý vị sẽ nhận được thư. Xin hãy đưa con đi khám bác sĩ.
+  - id: stay-home
+    title: Khi nào nên cho con ở nhà
+    items:
+      - Hãy cho con ở nhà khi bị sốt, cho đến khi hết sốt 24 giờ mà không cần uống thuốc hạ sốt.
+      - Hãy cho con ở nhà khi bị nôn, tiêu chảy, hoặc bệnh truyền nhiễm như cúm, viêm họng do liên cầu khuẩn, thủy đậu hoặc đau mắt đỏ, cho đến khi bác sĩ hoặc y tá nói là an toàn.
+      - Trường có thể cho trẻ bị bệnh về nhà và sẽ báo cho quý vị khi nào trẻ có thể đi học lại.
+      - Nếu con quý vị có chấy, trường sẽ báo cho quý vị trong vòng 48 giờ.
+  - id: injuries
+    title: Chấn thương và va đập ở đầu
+    items:
+      - Nếu nghi ngờ con bị chấn thương đầu (chấn động não), con sẽ được cho ngừng hoạt động và trường sẽ liên lạc với quý vị.
+      - Con quý vị chỉ được trở lại thể thao hoặc các hoạt động sau khi hoàn tất các bước quay lại của trường, bao gồm sự chấp thuận của bác sĩ.
+  - id: rights
+    title: Quyền của quý vị
+    items:
+      - Quý vị có thể yêu cầu xem hồ sơ sức khỏe tại trường của con mình.
+      - Quý vị có quyền nhận thông tin bằng ngôn ngữ mình hiểu. Hãy yêu cầu trường cung cấp thông dịch viên hoặc mẫu đơn đã dịch; dịch vụ này miễn phí.
+      - Thông tin sức khỏe tại trường được giữ kín và chỉ chia sẻ với nhân viên cần biết để chăm sóc con quý vị.

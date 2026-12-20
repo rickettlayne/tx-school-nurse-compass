@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}{{ fam.ui.title }} | {{ site.name }}{% endblock %}
+{% block content %}
+<nav class="lang-switch no-print" aria-label="Languages">
+  {% for f in guide.family %}
+  <a href="{{ f.code }}.html" lang="{{ f.code }}" {% if f.code == fam.code %}aria-current="page"{% endif %}>{{ f.name }}</a>
+  {% endfor %}
+</nav>
+<article class="family" dir="{{ fam.dir }}">
+  <div class="page-head">
+    <div>
+      <h1>{{ fam.ui.title }}</h1>
+      <p class="lead">{{ fam.ui.intro }}</p>
+    </div>
+    <button class="btn no-print" type="button" data-print>{{ fam.ui.print }}</button>
+  </div>
+  {% if not fam.reviewed and fam.ui.translation_note %}
+  <p class="callout">{{ fam.ui.translation_note }}</p>
+  {% endif %}
+  <div class="family-grid">
+    {% for s in fam.sections %}
+    <section class="family-section" id="{{ s.id }}">
+      <h2>{{ s.title }}</h2>
+      <ul>
+        {% for item in s.items %}<li>{{ item }}</li>{% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+  <p class="ask"><strong>{{ fam.ui.ask_nurse }}</strong></p>
+  <p class="small">{{ fam.ui.disclaimer }}</p>
+  <p class="print-only" lang="en" dir="ltr">{{ site.name }} &middot; {{ fam.english_name }} &middot; {{ site.content_reviewed | longdate }}</p>
+</article>
+{% endblock %}

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from .models import Change, ContentError, Guide, Source, Topic, _check_url, _to_date
+from .models import Change, ContentError, FamilyGuide, Guide, Source, Topic, _check_url, _to_date
 
 DEFAULT_CONTENT_DIR = Path(__file__).resolve().parents[2] / "content"
 
@@ -43,9 +43,34 @@ def load_guide(content_dir: Path = DEFAULT_CONTENT_DIR) -> Guide:
         for s in _read_yaml(content_dir / "sources.yaml") or []
     ]
 
-    guide = Guide(site=site, topics=topics, changes=changes, sources=sources)
+    family = load_family(content_dir / "family")
+
+    guide = Guide(site=site, topics=topics, changes=changes, sources=sources, family=family)
     _cross_check(guide)
     return guide
+
+
+def load_family(family_dir: Path) -> list[FamilyGuide]:
+    """Load the family guide in every language; English first, then by English name."""
+    if not family_dir.exists():
+        return []
+    guides = [FamilyGuide.from_dict(_read_yaml(p)) for p in sorted(family_dir.glob("*.yaml"))]
+    by_code = {g.code: g for g in guides}
+    _no_duplicates([g.code for g in guides], "family guide language code")
+    if "en" not in by_code:
+        raise ContentError("family guide: en.yaml (the English source) is required")
+    source_ids = [s.id for s in by_code["en"].sections]
+    for g in guides:
+        ids = [s.id for s in g.sections]
+        if ids != source_ids:
+            missing = sorted(set(source_ids) - set(ids))
+            extra = sorted(set(ids) - set(source_ids))
+            raise ContentError(
+                f"family guide '{g.code}': sections must match English in the same order "
+                f"(missing {missing}, extra {extra})"
+            )
+    others = sorted((g for g in guides if g.code != "en"), key=lambda g: g.english_name)
+    return [by_code["en"], *others]
 
 
 def _cross_check(guide: Guide) -> None:

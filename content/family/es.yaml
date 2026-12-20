@@ -1,0 +1,70 @@
+code: es
+name: Español
+english_name: Spanish
+dir: ltr
+reviewed: false
+ui:
+  title: Guía de salud para familias
+  intro: Lo que las familias de estudiantes de escuelas públicas de Texas necesitan saber sobre la salud en la escuela.
+  languages: Idiomas
+  print: Imprimir esta página
+  translation_note: Esta traducción fue preparada con inteligencia artificial y todavía no ha sido revisada por un hablante nativo. Si algo no está claro, pregunte a la enfermera de la escuela.
+  ask_nurse: ¿Preguntas? Llame o visite a la enfermera de su escuela.
+  disclaimer: Esta es información general, no es consejo médico ni legal. Los formularios y reglas de su distrito escolar pueden agregar más requisitos.
+sections:
+  - id: before-school
+    title: Antes de que empiece la escuela
+    items:
+      - Su hijo debe tener las vacunas que exige Texas, o una exención válida, para asistir a la escuela.
+      - Una exención médica debe estar firmada por un médico de EE. UU. (MD o DO). Es válida por un año, a menos que indique que la condición es de por vida.
+      - Una exención por creencias personales usa el formulario oficial del DSHS de Texas. Puede descargarlo del sitio web del DSHS. Debe estar notariado y es válido por dos años.
+      - Los estudiantes que vienen de otra escuela pueden asistir hasta 30 días mientras llegan sus registros de vacunas.
+      - Informe a la escuela sobre cualquier alergia a alimentos o condición de salud al inscribir a su hijo.
+  - id: consent
+    title: Su permiso para la atención médica en la escuela
+    items:
+      - Cada año la escuela le pregunta qué servicios de salud permite. Por favor devuelva el formulario.
+      - Los servicios de atención médica (por ejemplo, tratamiento de la enfermera más allá de primeros auxilios) necesitan su permiso primero.
+      - Los primeros auxilios se dan a menos que usted diga que no por escrito.
+      - En una emergencia, la escuela siempre ayudará a su hijo y luego se comunicará con usted.
+      - Puede cambiar sus decisiones en cualquier momento avisando a la escuela por escrito.
+  - id: medicine
+    title: Medicamentos en la escuela
+    items:
+      - Traiga el medicamento en su envase original de la farmacia o tienda, con la etiqueta.
+      - Llene el formulario escrito de solicitud de medicamentos de la escuela. La escuela no puede dar medicamentos sin él.
+      - Su hijo puede llevar un inhalador para el asma o epinefrina (EpiPen o aerosol nasal) si usted y el médico firman los formularios de la escuela.
+      - Pregunte a la enfermera qué medicamentos sin receta puede dar su escuela con su permiso por escrito.
+  - id: health-plans
+    title: Diabetes, convulsiones, alergias y otras condiciones
+    items:
+      - "Diabetes: traiga el plan para la diabetes del médico de su hijo. La enfermera hará un plan de salud escolar y capacitará al personal."
+      - "Convulsiones: puede entregar a la escuela un plan para convulsiones, llenado con el médico de su hijo en el formulario de Texas."
+      - "Alergias: pida a la enfermera un plan de acción para alergias y traiga cualquier medicamento de emergencia."
+      - Si su hijo necesita un teléfono para un aparato médico (como un monitor de glucosa), un médico de Texas debe enviar una nota al director.
+      - Si una condición de salud afecta el aprendizaje, puede preguntar a la escuela sobre un plan de la Sección 504.
+  - id: screenings
+    title: Exámenes de salud
+    items:
+      - "Vista y oído: niños de 4 años, kínder, grados 1, 3, 5 y 7, y todos los estudiantes nuevos."
+      - "Columna: niñas en los grados 5 y 7, niños en el grado 8."
+      - "Revisión de la piel por riesgo de diabetes: grados 1, 3, 5 y 7 en algunas partes de Texas."
+      - La escuela le pedirá su permiso. Si su hijo no pasa el examen, recibirá una carta. Por favor lleve a su hijo al médico.
+  - id: stay-home
+    title: Cuándo dejar a su hijo en casa
+    items:
+      - Deje a su hijo en casa si tiene fiebre, hasta que lleve 24 horas sin fiebre sin tomar medicamento para la fiebre.
+      - Deje a su hijo en casa si tiene vómito, diarrea o una enfermedad contagiosa como gripe, infección de garganta por estreptococo, varicela o conjuntivitis, hasta que el médico o la enfermera diga que es seguro regresar.
+      - La escuela puede mandar a casa a un niño enfermo y le dirá cuándo puede regresar.
+      - Si su hijo tiene piojos, la escuela le avisará dentro de 48 horas.
+  - id: injuries
+    title: Lesiones y golpes en la cabeza
+    items:
+      - Si se sospecha una lesión en la cabeza (conmoción cerebral), su hijo dejará la actividad y la escuela se comunicará con usted.
+      - Su hijo puede volver a los deportes o actividades solo después de seguir los pasos de regreso de la escuela, incluida la aprobación de un médico.
+  - id: rights
+    title: Sus derechos
+    items:
+      - Puede pedir ver los registros de salud escolares de su hijo.
+      - Tiene derecho a recibir información en un idioma que entienda. Pida a la escuela un intérprete o formularios traducidos; es gratis.
+      - La información de salud escolar se mantiene privada y solo se comparte con el personal que la necesita para cuidar a su hijo.
