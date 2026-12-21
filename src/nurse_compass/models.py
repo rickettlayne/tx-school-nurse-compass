@@ -79,6 +79,15 @@ class Requirement:
     recent_change: str | None = None
     calendar: list[CalendarItem] = field(default_factory=list)
     topic_id: str = ""
+    short_text: str | None = None
+
+    @property
+    def short(self) -> str:
+        """One-line answer: the optional `short` field, else the summary's first sentence."""
+        if self.short_text:
+            return self.short_text
+        match = re.match(r"(.+?[.!?])(\s|$)", self.summary)
+        return match.group(1) if match else self.summary
 
     def needs_review(self, today: dt.date, review_after_days: int) -> bool:
         too_old = (today - self.last_verified).days > review_after_days
@@ -114,6 +123,7 @@ class Requirement:
             recent_change=" ".join(str(data["recent_change"]).split()) if data.get("recent_change") else None,
             calendar=calendar,
             topic_id=topic_id,
+            short_text=data.get("short"),
         )
 
 
@@ -159,6 +169,17 @@ class Source:
 
 
 @dataclass
+class Category:
+    name: str
+    when: str
+    topics: list[Topic]
+
+    @property
+    def slug(self) -> str:
+        return re.sub(r"[^a-z0-9]+", "-", self.name.lower()).strip("-")
+
+
+@dataclass
 class Guide:
     site: dict
     topics: list[Topic]
@@ -176,11 +197,16 @@ class Guide:
                 return t
         raise KeyError(topic_id)
 
-    def categories(self) -> list[tuple[str, list[Topic]]]:
+    def categories(self) -> list["Category"]:
+        """Topics grouped into sections, in the order set in site.yaml (then any others)."""
         grouped: dict[str, list[Topic]] = {}
         for t in self.topics:
             grouped.setdefault(t.category, []).append(t)
-        return list(grouped.items())
+        configured = self.site.get("categories") or []
+        result = [Category(c["name"], c.get("when", ""), grouped.pop(c["name"])) for c in configured
+                  if c["name"] in grouped]
+        result += [Category(name, "", topics) for name, topics in grouped.items()]
+        return result
 
     def calendar(self) -> list[tuple[str, list[tuple[CalendarItem, Requirement]]]]:
         """Calendar items grouped by month, in school-year order (July to June)."""

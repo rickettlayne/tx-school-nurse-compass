@@ -2,15 +2,17 @@
 {% from "macros.html" import requirement_card %}
 {% block title %}{{ topic.title }} | {{ site.name }}{% endblock %}
 {% block content %}
-<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Topics</a> / {{ topic.category }}</nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#situations">{{ topic.category }}</a></nav>
 <h1>{{ topic.title }}</h1>
 <p class="lead">{{ topic.summary }}</p>
-<nav class="toc" aria-label="On this page">
-  <ol>
-    {% for r in topic.requirements %}<li><a href="#{{ r.id }}">{{ r.title }}</a></li>{% endfor %}
-  </ol>
-</nav>
+<div class="list-head">
+  <h2>{{ topic.requirements | length }} rules to know</h2>
+  <button class="btn btn-quiet no-print" type="button" data-expand>Open all</button>
+</div>
+<p class="hint no-print">Each line is the short answer. Select a rule to see what to do and the law behind it.</p>
+<div class="req-list">
 {% for r in topic.requirements %}
   {{ requirement_card(r, needs_review) }}
 {% endfor %}
+</div>
 {% endblock %}

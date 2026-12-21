@@ -8,6 +8,27 @@
     btn.addEventListener("click", function () { window.print(); });
   });
 
+  // Rules on topic pages: open the one named in the address, and "Open all"
+  var openTarget = function () {
+    var id = decodeURIComponent(window.location.hash.slice(1));
+    var el = id && document.getElementById(id);
+    if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView(); }
+  };
+  openTarget();
+  window.addEventListener("hashchange", openTarget);
+  var expand = document.querySelector("[data-expand]");
+  if (expand) {
+    expand.addEventListener("click", function () {
+      var all = document.querySelectorAll("details.req");
+      var anyClosed = Array.prototype.some.call(all, function (d) { return !d.open; });
+      all.forEach(function (d) { d.open = anyClosed; });
+      expand.textContent = anyClosed ? "Close all" : "Open all";
+    });
+  }
+  window.addEventListener("beforeprint", function () {
+    document.querySelectorAll("details.req").forEach(function (d) { d.open = true; });
+  });
+
   // Search (home page)
   var input = document.getElementById("q");
   var list = document.getElementById("results");

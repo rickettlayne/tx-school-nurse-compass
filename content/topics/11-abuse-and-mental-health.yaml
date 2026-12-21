@@ -1,6 +1,6 @@
 id: abuse-and-mental-health
 title: Child abuse reporting, suicide prevention and mental health
-category: Disease, abuse and wellbeing
+category: Illness, lice and child safety
 summary: >-
   Nurses are professionals under the Family Code and must personally report
   suspected abuse or neglect within 48 hours. Districts must also have
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: abuse-reporting
     title: Report suspected abuse or neglect within 48 hours
+    short: "Report suspected abuse yourself within 48 hours. Telling the principal doesn't count."
     summary: >-
       A professional, including a nurse, who has reasonable cause to believe
       a child has been or may be abused or neglected must make a report no
@@ -31,6 +32,7 @@ requirements:
 
   - id: suicide-prevention
     title: Follow district suicide prevention procedures, including parent notice
+    short: "Follow the district's suicide prevention steps, including telling the parent."
     summary: >-
       District improvement plans must include suicide prevention programs
       with a procedure for notifying the parent or guardian. Follow your

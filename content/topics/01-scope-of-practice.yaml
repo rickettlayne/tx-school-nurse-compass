@@ -1,6 +1,6 @@
 id: scope-of-practice
 title: Nursing scope, supervision and delegation
-category: Practice foundations
+category: Your role and license
 summary: >-
   School nurses practice under the Texas Nursing Practice Act and Board of
   Nursing (BON) rules, not under school district policy alone. District policy
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: npa-standards
     title: Follow the Nursing Practice Act and BON standards in every setting
+    short: "Your nursing license rules come first. District policy can't expand what you're allowed to do."
     summary: >-
       Every RN and LVN in a school must meet the BON's minimum standards of
       nursing practice (accurate assessment, documentation, safe medication
@@ -33,6 +34,7 @@ requirements:
 
   - id: lvn-supervision
     title: LVNs must work under the direction of an RN or physician
+    short: "LVNs can't work on their own. An RN or physician must supervise them."
     summary: >-
       An LVN may not practice independently in a school. BON Position
       Statement 15.13 (Role of LVNs and RNs in School Health) says the LVN
@@ -52,6 +54,7 @@ requirements:
 
   - id: delegation
     title: Delegate tasks to unlicensed staff only under BON delegation rules
+    short: "Only an RN can hand nursing tasks to other staff, and must train and supervise them."
     summary: >-
       An RN may delegate some tasks (for example routine medication
       administration) to unlicensed school staff only when BON delegation
@@ -74,6 +77,7 @@ requirements:
 
   - id: license-renewal
     title: Keep licensure and continuing education current
+    short: "Renew every 2 years with your CE hours, including the human trafficking course."
     summary: >-
       Texas nursing licenses renew every two years. Renewal requires the
       BON's continuing competency hours, plus specific courses the law adds,
@@ -95,6 +99,7 @@ requirements:
 
   - id: no-staffing-ratio
     title: Know that Texas sets no school nurse staffing ratio
+    short: "Texas doesn't require a nurse on every campus, so trained staff fill gaps you must cover."
     summary: >-
       Texas law does not require a nurse on every campus or set a
       nurse-to-student ratio. Several laws therefore rely on trained

@@ -1,6 +1,6 @@
 id: concussion
 title: Concussions
-category: Emergencies and safety
+category: Emergencies and injuries
 summary: >-
   Texas has long required concussion oversight for school athletics. SB 2398
   (2025) adds a concussion policy for all school activities, not just
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: concussion-athletics
     title: Athletics concussion oversight and return-to-play
+    short: "Athletes with a possible concussion sit out until a doctor clears them."
     summary: >-
       Districts with athletics must have a concussion oversight team and a
       return-to-play protocol. A student athlete suspected of a concussion
@@ -26,6 +27,7 @@ requirements:
 
   - id: concussion-all-activities
     title: Concussion response for all school activities (SB 2398)
+    short: "Any student with a possible concussion stops the activity, and parents are called."
     summary: >-
       Each district must adopt a policy for concussions suspected during any
       school activity. A student must be removed from the activity

@@ -1,5 +1,9 @@
 # Site-wide settings. Change the name here and rebuild; nothing else needs editing.
 name: Texas School Nurse Compass
+# One plain sentence that says what the site is for (shown first on the home page).
+purpose: >-
+  A free cheat sheet of what Texas law requires school nurses to do, so nothing
+  gets missed and every answer links to the law it comes from.
 short_name: Nurse Compass
 tagline: Every legal requirement for Texas public school nurses, in plain language.
 description: >-
@@ -16,3 +20,19 @@ current_session_note: >-
 repo_url: https://github.com/rickettlayne/tx-school-nurse-compass
 # Requirements not re-verified within this many days are flagged "Needs review".
 review_after_days: 365
+
+# Home-page sections, in the order a nurse is most likely to need them.
+# "name" must match the "category" field in the topic files.
+categories:
+  - name: Medicine and ongoing health conditions
+    when: Giving medicine, or caring for a student with diabetes, seizures or allergies.
+  - name: Emergencies and injuries
+    when: A student is having an emergency or got hurt, or you are stocking emergency supplies.
+  - name: Illness, lice and child safety
+    when: A student is sick or has lice, or you suspect abuse or a mental health crisis.
+  - name: Shots and screenings
+    when: Checking vaccine records and exemptions, or running vision, hearing and spine screenings.
+  - name: Permission forms and records
+    when: Deciding whether you need a parent's permission, or sharing health records.
+  - name: Your role and license
+    when: What you may and may not do as an RN or LVN, delegating to staff, and your license.

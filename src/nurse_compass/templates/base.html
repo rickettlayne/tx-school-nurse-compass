@@ -18,12 +18,12 @@
         <span>{{ site.name }}</span>
       </a>
       <nav aria-label="Main">
-        <a href="{{ root }}index.html" {% if page == 'home' %}aria-current="page"{% endif %}>Topics</a>
-        <a href="{{ root }}quick-reference.html" {% if page == 'quick' %}aria-current="page"{% endif %}>Quick reference</a>
-        <a href="{{ root }}calendar.html" {% if page == 'calendar' %}aria-current="page"{% endif %}>Calendar</a>
+        <a href="{{ root }}index.html" {% if page == 'home' %}aria-current="page"{% endif %}>Home</a>
+        <a href="{{ root }}quick-reference.html" {% if page == 'quick' %}aria-current="page"{% endif %}>One-page summary</a>
+        <a href="{{ root }}calendar.html" {% if page == 'calendar' %}aria-current="page"{% endif %}>Year calendar</a>
         <a href="{{ root }}checklist.html" {% if page == 'checklist' %}aria-current="page"{% endif %}>My checklist</a>
         <a href="{{ root }}family/index.html" {% if page == 'family' %}aria-current="page"{% endif %}>For families</a>
-        <a href="{{ root }}changes.html" {% if page == 'changes' %}aria-current="page"{% endif %}>Law changes</a>
+        <a href="{{ root }}changes.html" {% if page == 'changes' %}aria-current="page"{% endif %}>What's new</a>
         <a href="{{ root }}about.html" {% if page == 'about' %}aria-current="page"{% endif %}>About</a>
       </nav>
     </div>

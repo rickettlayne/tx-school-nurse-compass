@@ -12,10 +12,10 @@
   </div>
 </div>
 <p class="progress" aria-live="polite"><span id="done-count">0</span> of {{ guide.requirements | length }} complete</p>
-{% for category, topics in guide.categories() %}
+{% for cat in guide.categories() %}
 <section class="check-section">
-  <h2>{{ category }}</h2>
-  {% for t in topics %}
+  <h2>{{ cat.name }}</h2>
+  {% for t in cat.topics %}
   <fieldset>
     <legend>{{ t.title }}</legend>
     {% for r in t.requirements %}

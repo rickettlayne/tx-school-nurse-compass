@@ -1,6 +1,6 @@
 id: chronic-conditions
 title: Diabetes, seizures, allergies and other chronic conditions
-category: Medications and chronic conditions
+category: Medicine and ongoing health conditions
 summary: >-
   Texas has specific laws for students with diabetes, seizure disorders and
   food allergies, and federal disability law (Section 504 and IDEA) covers
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: diabetes-plans
     title: Diabetes management plans and individualized health plans
+    short: "Get the doctor's diabetes plan each year and write the school health plan from it."
     summary: >-
       The parent provides a diabetes management and treatment plan from the
       student's physician. The school nurse, in cooperation with the
@@ -30,6 +31,7 @@ requirements:
 
   - id: diabetes-udca
     title: Train unlicensed diabetes care assistants
+    short: "Train staff diabetes helpers: at least 1 per campus with a full-time nurse, 3 without."
     summary: >-
       The principal of each school with a student with diabetes must seek
       employees who are not health care professionals to serve as unlicensed
@@ -56,6 +58,7 @@ requirements:
 
   - id: seizure-plan
     title: Accept and use seizure management and treatment plans
+    short: "Parents may give you a seizure plan on the TEA form. Review it and share it with staff."
     summary: >-
       A parent may submit a seizure management and treatment plan,
       developed with the student's treating physician on the TEA form. The
@@ -76,6 +79,7 @@ requirements:
 
   - id: seizure-training
     title: Complete seizure training (nurses) and seizure awareness training (staff)
+    short: "You must take the state's online seizure course. Other staff take an awareness course."
     summary: >-
       School nurses must complete a TEA-approved online course on managing
       students with seizure disorders. Other employees who regularly work
@@ -94,6 +98,7 @@ requirements:
 
   - id: food-allergy
     title: Food allergy and anaphylaxis policy
+    short: "Districts need a food allergy policy, reviewed yearly, and must ask about allergies at enrollment."
     summary: >-
       Districts and charter schools must adopt a policy for students with a
       diagnosed food allergy at risk for anaphylaxis, based on the DSHS
@@ -116,6 +121,7 @@ requirements:
 
   - id: section-504
     title: Health services under Section 504 and IDEA
+    short: "Health conditions that affect learning may need a 504 plan or health services in the IEP."
     summary: >-
       Students whose health conditions limit a major life activity may need
       a Section 504 plan, and students in special education may need school

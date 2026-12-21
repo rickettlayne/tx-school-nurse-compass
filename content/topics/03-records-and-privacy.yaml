@@ -1,6 +1,6 @@
 id: records-and-privacy
 title: Health records, privacy and documentation
-category: Consent, records and privacy
+category: Permission forms and records
 summary: >-
   Health records a school keeps are education records under FERPA, so FERPA
   (not HIPAA) usually governs who can see them. Parents have a right to see
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: ferpa
     title: Treat school health records as FERPA education records
+    short: "Student health records are private school records under FERPA. Share only with staff who need them."
     summary: >-
       Records about a student kept by a school-employed nurse are generally
       education records under FERPA. Share them inside the school only with
@@ -30,6 +31,7 @@ requirements:
 
   - id: parent-access
     title: Give parents access to their child's health records
+    short: "Parents can see their child's health records."
     summary: >-
       Texas law gives parents the right to review their child's school
       records, including health records, and Chapter 26 lists other parental
@@ -48,6 +50,7 @@ requirements:
 
   - id: documentation
     title: Document assessments, care and communication to BON standards
+    short: "Document every visit, dose and parent call."
     summary: >-
       BON standards require accurate, timely documentation of assessments,
       interventions, medication administration and communication with

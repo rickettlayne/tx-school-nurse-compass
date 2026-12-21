@@ -3,16 +3,16 @@
 {% block content %}
 <div class="page-head">
   <div>
-    <h1>Nurse quick reference</h1>
+    <h1>One-page summary</h1>
     <p class="lead">Every requirement on one page. Print it or save it as a PDF for the health office.</p>
   </div>
   <button class="btn no-print" type="button" data-print>Print / save as PDF</button>
 </div>
 <p class="print-only">{{ site.name }} &middot; reviewed {{ site.content_reviewed | longdate }} &middot; not legal advice; confirm with cited sources.</p>
-{% for category, topics in guide.categories() %}
+{% for cat in guide.categories() %}
 <section class="qr-section">
-  <h2>{{ category }}</h2>
-  {% for t in topics %}
+  <h2>{{ cat.name }}</h2>
+  {% for t in cat.topics %}
   <h3><a href="topics/{{ t.id }}.html">{{ t.title }}</a></h3>
   <table class="qr">
     <thead><tr><th>Requirement</th><th>Key action</th><th>When</th><th>Source</th></tr></thead>

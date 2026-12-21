@@ -1,6 +1,6 @@
 id: immunizations
 title: Immunizations and exemptions
-category: Screenings and immunizations
+category: Shots and screenings
 summary: >-
   Students must show the vaccines DSHS requires (or a valid exemption) to
   attend. The nurse usually reviews records, manages provisional enrollment,
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: imm-requirements
     title: Verify each student meets DSHS vaccine requirements
+    short: "Students need the state-required vaccines, or a valid exemption, to attend."
     summary: >-
       DSHS sets the required vaccines and doses by grade (for example
       DTaP/Tdap, polio, MMR, hepatitis A and B, varicella and meningococcal,
@@ -34,6 +35,7 @@ requirements:
 
   - id: imm-provisional
     title: Manage provisional enrollment (30 days)
+    short: "Transfer students get 30 days to show vaccine records."
     summary: >-
       A student who has received at least one dose of each required vaccine
       and is on schedule to finish may be enrolled provisionally. Transfer
@@ -54,6 +56,7 @@ requirements:
 
   - id: imm-exemptions
     title: Accept only valid medical and conscientious exemptions
+    short: "Accept only the official notarized DSHS affidavit (good 2 years) or a doctor's medical exemption (good 1 year)."
     summary: >-
       Conscientious exemptions need the official DSHS affidavit, completed
       and notarized. Since September 1, 2025 (HB 1586) families can download
@@ -81,6 +84,7 @@ requirements:
 
   - id: imm-annual-report
     title: Submit the annual immunization status report to DSHS
+    short: "Send the state your yearly vaccine report each fall."
     summary: >-
       Schools report student immunization and exemption status to DSHS each
       year and must allow DSHS or local health department audits of records.

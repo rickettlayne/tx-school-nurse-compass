@@ -1,6 +1,6 @@
 id: communicable-disease
 title: Communicable disease, exclusion and lice
-category: Disease, abuse and wellbeing
+category: Illness, lice and child safety
 summary: >-
   School authorities must report notifiable conditions to the local health
   authority, exclude students with certain conditions, notify parents about
@@ -8,6 +8,7 @@ summary: >-
 requirements:
   - id: disease-reporting
     title: Report notifiable conditions to the local health authority
+    short: "Report reportable illnesses (like measles or an outbreak) to the local health department."
     summary: >-
       School authorities, including school nurses, must report suspected
       cases of notifiable conditions (for example measles, pertussis or
@@ -27,6 +28,7 @@ requirements:
 
   - id: exclusion
     title: Exclude students with conditions listed in DSHS rules
+    short: "Send home students with listed illnesses, including fever until 24 hours fever-free without medicine."
     summary: >-
       DSHS rules list conditions that require exclusion from school,
       including fever, influenza, COVID-19, strep throat, chickenpox,
@@ -46,6 +48,7 @@ requirements:
 
   - id: lice
     title: Notify parents about head lice
+    short: "Tell the child's parent within 48 hours and the class parents within 5 school days, without naming the child."
     summary: >-
       When an elementary school nurse learns a child has lice, the nurse
       must notify that child's parent as soon as practicable and within 48
@@ -67,6 +70,7 @@ requirements:
 
   - id: bloodborne
     title: Bloodborne pathogen exposure control plan
+    short: "The district needs a bloodborne pathogen plan and must offer at-risk staff the hepatitis B vaccine."
     summary: >-
       Texas governmental entities, including school districts, must have a
       bloodborne pathogen exposure control plan meeting state law (modeled on

@@ -1,6 +1,6 @@
 id: emergencies
 title: Emergency medications and emergency response
-category: Emergencies and safety
+category: Emergencies and injuries
 summary: >-
   Texas schools keep or may keep stock emergency medicines (epinephrine,
   asthma rescue medicine, opioid antagonists) and emergency equipment (AEDs,
@@ -9,6 +9,7 @@ summary: >-
 requirements:
   - id: epinephrine
     title: Unassigned epinephrine, now including nasal spray (SB 1619)
+    short: "Schools may stock epinephrine, now including nasal spray, for trained staff to use. Report every use."
     summary: >-
       Under Education Code Subchapter E, schools with a policy may keep
       unassigned epinephrine and let trained staff give it to anyone
@@ -36,6 +37,7 @@ requirements:
 
   - id: respiratory-distress
     title: Unassigned asthma rescue medication
+    short: "Schools may stock asthma rescue inhalers for trained staff to use. Report every use."
     summary: >-
       Schools may adopt a policy to keep unassigned medication for
       respiratory distress (albuterol, levalbuterol or others DSHS
@@ -56,6 +58,7 @@ requirements:
 
   - id: opioid-antagonist
     title: Opioid antagonist (naloxone) policy for grades 6 to 12
+    short: "Campuses with grades 6 to 12 must stock naloxone with a trained person there during school hours."
     summary: >-
       Every district must adopt and implement a policy for campuses serving
       grades 6 to 12 that lets authorized and trained staff give an opioid
@@ -78,6 +81,7 @@ requirements:
 
   - id: aed-cardiac-plan
     title: AEDs, CPR certification and the cardiac emergency response plan (SB 865)
+    short: "Every campus needs an AED, nurses need CPR/AED certification, and a cardiac emergency plan is due by 2027-28."
     summary: >-
       School nurses, assistant nurses, coaches, PE teachers, band directors,
       cheer coaches and student athletic trainers must take part in CPR and
@@ -112,6 +116,7 @@ requirements:
 
   - id: airway-clearance
     title: Airway clearance (anti-choking) device on each campus (HB 549)
+    short: "Each campus needs an anti-choking device and a trained employee near where students eat."
     summary: >-
       Starting in 2025-26, districts must keep at least one noninvasive
       airway clearance device on each campus, stored where the principal
@@ -134,6 +139,7 @@ requirements:
 
   - id: bleeding-control
     title: Bleeding control stations and training
+    short: "Each campus needs Stop the Bleed kits and trained staff."
     summary: >-
       Districts must keep bleeding control stations in easily accessible
       campus areas chosen by the school safety and security committee. Kits
@@ -156,6 +162,7 @@ requirements:
 
   - id: emergency-plan
     title: Take part in the district emergency operations plan
+    short: "Your role in lockdowns and evacuations should be written into the district plan."
     summary: >-
       Each district must have a multi-hazard emergency operations plan. The
       nurse's role (triage, medical supplies, student medication during a

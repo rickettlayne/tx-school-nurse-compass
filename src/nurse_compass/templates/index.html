@@ -1,39 +1,66 @@
 {% extends "base.html" %}
 {% block content %}
 <section class="hero">
-  <h1>{{ site.tagline }}</h1>
-  <p class="lead">{{ site.description }}</p>
+  <p class="eyebrow">For Texas public schools</p>
+  <h1>Know what Texas law expects of school nurses.</h1>
+  <p class="lead">{{ site.purpose }}</p>
   <div class="search">
-    <label for="q" class="sr-only">Search requirements</label>
-    <input id="q" type="search" placeholder="Search, for example: lice, epinephrine, 504, exemption" autocomplete="off">
+    <label for="q" class="sr-only">Search</label>
+    <input id="q" type="search" placeholder="Search a topic, for example: lice, EpiPen, vaccines, consent" autocomplete="off">
     <ul id="results" class="results" hidden></ul>
   </div>
-  <ul class="stats">
-    <li><strong>{{ guide.topics | length }}</strong> topics</li>
-    <li><strong>{{ guide.requirements | length }}</strong> requirements</li>
-    <li><strong>{{ guide.requirements | map(attribute='citations') | map('length') | sum }}</strong> legal citations</li>
-  </ul>
+  <p class="trust">{{ guide.requirements | length }} requirements, each linked to the law it comes from. Last checked {{ site.content_reviewed | longdate }}.</p>
 </section>
 
-<section class="notice">
-  <p>{{ site.current_session_note }}</p>
-  <p><a href="changes.html">See what changed recently &rarr;</a></p>
-</section>
-
-{% for category, topics in guide.categories() %}
-<section class="category">
-  <h2>{{ category }}</h2>
-  <div class="cards">
-    {% for t in topics %}
-    <a class="card" href="topics/{{ t.id }}.html">
-      <h3>{{ t.title }}</h3>
-      <p>{{ t.summary | truncate(170) }}</p>
-      <span class="card-meta">{{ t.requirements | length }} requirements
-        {% set review = t.requirements | selectattr('id', 'in', needs_review) | list | length %}
-        {% if review %}&middot; {{ review }} need review{% endif %}</span>
+<section aria-labelledby="who">
+  <h2 id="who" class="section-title">Who it's for</h2>
+  <div class="who">
+    <a class="who-card" href="#situations">
+      <h3>School nurses</h3>
+      <p>Look up a rule in the moment, or plan the school year so every legal deadline is covered.</p>
+      <span class="go">Find your situation &rarr;</span>
     </a>
+    <a class="who-card" href="family/index.html">
+      <h3>Families</h3>
+      <p>A one-page guide for parents about health at school, in 8 languages.</p>
+      <span class="go">Open the family guide &rarr;</span>
+    </a>
+    <a class="who-card" href="quick-reference.html">
+      <h3>Principals and health services leads</h3>
+      <p>See every requirement on one page and check that each campus is covered.</p>
+      <span class="go">Open the one-page summary &rarr;</span>
+    </a>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how">
+  <h2 id="how" class="section-title">How to use it</h2>
+  <ol class="steps">
+    <li><strong>Pick your situation</strong> below, such as giving medicine or a student who is sick.</li>
+    <li><strong>Read the one-line answer</strong> for each rule. That's usually all you need.</li>
+    <li><strong>Open a rule</strong> for the steps to take and a link to the actual law.</li>
+  </ol>
+  <p class="tools">Planning ahead? Use the <a href="calendar.html">year calendar</a> and the <a href="checklist.html">campus checklist</a>.</p>
+</section>
+
+<section id="situations" aria-labelledby="sit">
+  <h2 id="sit" class="section-title">What do you need help with?</h2>
+  <div class="situations">
+    {% for cat in guide.categories() %}
+    <div class="situation">
+      <h3>{{ cat.name }}</h3>
+      {% if cat.when %}<p class="when">{{ cat.when }}</p>{% endif %}
+      <ul>
+        {% for t in cat.topics %}
+        <li><a href="topics/{{ t.id }}.html">{{ t.title }}</a> <span class="count">{{ t.requirements | length }} rules</span></li>
+        {% endfor %}
+      </ul>
+    </div>
     {% endfor %}
   </div>
 </section>
-{% endfor %}
+
+<section class="notice">
+  <p><strong>What's new:</strong> {{ site.current_session_note }} <a href="changes.html">See the changes &rarr;</a></p>
+</section>
 {% endblock %}

@@ -1,6 +1,6 @@
 id: consent-and-notice
 title: Parental consent and notice for health services (SB 12)
-category: Consent, records and privacy
+category: Permission forms and records
 summary: >-
   Senate Bill 12 (89th Legislature, 2025) changed when schools need a
   parent's permission before a nurse acts. TEA guidance sorts care into four
@@ -11,6 +11,7 @@ summary: >-
 requirements:
   - id: sb12-health-care-consent
     title: Get active parental consent before health-care services, except in emergencies
+    short: "Get a parent's OK before treatment beyond first aid, except in an emergency."
     summary: >-
       Health-care services require active, informed parental consent before
       they are given. Emergency care is the exception. Districts may not use
@@ -33,6 +34,7 @@ requirements:
 
   - id: sb12-first-aid-opt-out
     title: Give first aid and other health-related services unless a parent opted out
+    short: "Give first aid unless the parent said no in writing."
     summary: >-
       First aid is a health-related service. It does not need consent in
       advance, and districts must not require an opt-in for first aid or for
@@ -55,6 +57,7 @@ requirements:
 
   - id: sb12-screening-consent
     title: Get prior consent before health screenings and well-being questionnaires
+    short: "Get a parent's OK before screenings or health questionnaires."
     summary: >-
       A health screening form or well-being questionnaire needs a parent's
       prior consent. DSHS has published an FAQ on how SB 12 applies to the
@@ -74,6 +77,7 @@ requirements:
 
   - id: sb12-notice
     title: Tell parents which health-related services are available on the campus
+    short: "Parents must be told which health services the campus offers and that they can say no."
     summary: >-
       Districts must notify parents of each health-related service available
       on the campus and of the parent's right to withhold or decline consent.
