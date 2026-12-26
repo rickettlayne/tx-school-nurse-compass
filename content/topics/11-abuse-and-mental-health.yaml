@@ -10,6 +10,7 @@ requirements:
   - id: abuse-reporting
     title: Report suspected abuse or neglect within 48 hours
     short: "Report suspected abuse yourself within 48 hours. Telling the principal doesn't count."
+    staff: "Every staff member must report suspected abuse themselves within 48 hours (Texas Abuse Hotline 1-800-252-5400). Telling the principal is not enough."
     summary: >-
       A professional, including a nurse, who has reasonable cause to believe
       a child has been or may be abused or neglected must make a report no
@@ -33,6 +34,7 @@ requirements:
   - id: suicide-prevention
     title: Follow district suicide prevention procedures, including parent notice
     short: "Follow the district's suicide prevention steps, including telling the parent."
+    staff: "If a student shows suicide warning signs, stay with them and get the counselor or nurse right away."
     summary: >-
       District improvement plans must include suicide prevention programs
       with a procedure for notifying the parent or guardian. Follow your

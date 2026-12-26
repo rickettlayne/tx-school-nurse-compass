@@ -112,3 +112,14 @@ def test_family_translations_match_english(guide):
 def test_right_to_left_languages(guide):
     rtl = {f.code for f in guide.family if f.dir == "rtl"}
     assert {"ar", "ur"} <= rtl
+
+
+def test_workflow_fields(guide):
+    from nurse_compass.models import profile_tags
+    tags = profile_tags(guide.site)
+    family_ids = {s.id for s in guide.family[0].sections}
+    for r in guide.requirements:
+        assert set(r.when) <= tags, r.id
+        assert r.family_section is None or r.family_section in family_ids, r.id
+        assert len(r.short) <= 160, r.id
+    assert sum(1 for r in guide.requirements if r.staff) >= 40

@@ -13,6 +13,7 @@ printable guide, and it is built to be kept current as laws change.
 
 | Page | What it does |
 | --- | --- |
+| **Campus walkthrough** | A guided, step-by-step tool for nurses. Answer a few questions about the campus, then work through 6 stages that open one at a time, showing only the rules that apply, with a progress bar and stage markers. Each rule shows what the nurse does, what to tell staff, and what to tell families. It ends with a printable staff briefing and a family handout in 8 languages. |
 | **Topics** | 12 topics and 48 requirements: scope of practice, SB 12 consent, records and FERPA, immunizations, screenings, medication, diabetes, seizures, allergies, emergency medicines and AEDs, concussions, communicable disease and lice, abuse reporting, SHAC. |
 | **Quick reference** | Every requirement on one printable page for the health office. |
 | **Calendar** | Recurring deadlines from July to June (screenings, state reports, trainings). |

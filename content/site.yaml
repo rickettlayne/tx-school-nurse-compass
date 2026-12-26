@@ -36,3 +36,38 @@ categories:
     when: Deciding whether you need a parent's permission, or sharing health records.
   - name: Your role and license
     when: What you may and may not do as an RN or LVN, delegating to staff, and your license.
+
+# Questions at the start of the guided workflow. A rule with a "when" list is
+# shown only if at least one of its tags is true. "Not sure" counts as yes.
+profile:
+  - id: grades
+    question: "Which grades does your campus serve?"
+    multi: true
+    options:
+      - {tag: elementary, label: Pre-K to grade 5}
+      - {tag: middle, label: Grades 6 to 8}
+      - {tag: high, label: Grades 9 to 12}
+  - id: delegation
+    tag: delegation
+    question: "Do you supervise an LVN or have unlicensed staff give medicine or care?"
+  - id: athletics
+    tag: athletics
+    question: "Does your campus have school sports (UIL athletics)?"
+  - id: diabetes
+    tag: diabetes
+    question: "Is a student with diabetes enrolled?"
+  - id: seizures
+    tag: seizures
+    question: "Is a student with a seizure disorder enrolled?"
+  - id: food_allergy
+    tag: food_allergy
+    question: "Is a student with a severe food allergy enrolled?"
+  - id: stock_epi
+    tag: stock_epi
+    question: "Does your district keep stock epinephrine (EpiPens or nasal spray) on campus?"
+  - id: stock_asthma
+    tag: stock_asthma
+    question: "Does your district keep stock asthma rescue inhalers on campus?"
+  - id: an_region
+    tag: an_region
+    question: "Is your region part of the acanthosis nigricans (diabetes risk) screening program?"

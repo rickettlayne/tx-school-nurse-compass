@@ -11,7 +11,7 @@ def test_build_writes_every_page(tmp_path):
     assert (out / "index.html").exists()
     assert (out / "assets" / "style.css").exists()
     assert (out / "assets" / "search-index.js").read_text().startswith("window.SEARCH_INDEX")
-    assert len(pages) == 6 + 1 + len(guide.family) + len(guide.topics)
+    assert len(pages) == 7 + 1 + len(guide.family) + len(guide.topics)
     for topic in guide.topics:
         html = (out / "topics" / f"{topic.id}.html").read_text()
         for req in topic.requirements:
@@ -45,3 +45,15 @@ def test_family_pages_have_language_and_direction(tmp_path):
         assert f'dir="{fam.dir}"' in html
         for section in fam.sections:
             assert f'id="{section.id}"' in html
+
+
+def test_workflow_page_embeds_safe_data(tmp_path):
+    import json, re
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    build_site(guide, tmp_path, today=dt.date(2026, 12, 19))
+    html = (tmp_path / "workflow.html").read_text(encoding="utf-8")
+    raw = re.search(r'<script type="application/json" id="wf-data">(.*?)</script>', html, re.S).group(1)
+    data = json.loads(raw)
+    assert len(data["stages"]) == len(guide.categories())
+    assert sum(len(s["rules"]) for s in data["stages"]) == len(guide.requirements)
+    assert [f["code"] for f in data["family"]][0] == "en"

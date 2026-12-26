@@ -10,6 +10,8 @@ requirements:
   - id: imm-requirements
     title: Verify each student meets DSHS vaccine requirements
     short: "Students need the state-required vaccines, or a valid exemption, to attend."
+    staff: "Registrars: students can't attend without required vaccines or a valid exemption. Send records to the nurse."
+    family_section: before-school
     summary: >-
       DSHS sets the required vaccines and doses by grade (for example
       DTaP/Tdap, polio, MMR, hepatitis A and B, varicella and meningococcal,
@@ -36,6 +38,8 @@ requirements:
   - id: imm-provisional
     title: Manage provisional enrollment (30 days)
     short: "Transfer students get 30 days to show vaccine records."
+    staff: "Registrars: transfer students may attend for 30 days while vaccine records arrive. Tell the nurse at enrollment."
+    family_section: before-school
     summary: >-
       A student who has received at least one dose of each required vaccine
       and is on schedule to finish may be enrolled provisionally. Transfer
@@ -57,6 +61,8 @@ requirements:
   - id: imm-exemptions
     title: Accept only valid medical and conscientious exemptions
     short: "Accept only the official notarized DSHS affidavit (good 2 years) or a doctor's medical exemption (good 1 year)."
+    staff: "Only the nurse decides if an exemption is valid. Students with exemptions may be kept home during an outbreak."
+    family_section: before-school
     summary: >-
       Conscientious exemptions need the official DSHS affidavit, completed
       and notarized. Since September 1, 2025 (HB 1586) families can download

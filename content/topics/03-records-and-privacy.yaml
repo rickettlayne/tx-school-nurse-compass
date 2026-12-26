@@ -10,6 +10,8 @@ requirements:
   - id: ferpa
     title: Treat school health records as FERPA education records
     short: "Student health records are private school records under FERPA. Share only with staff who need them."
+    staff: "Share a student's health information only with staff who need it to keep the student safe."
+    family_section: rights
     summary: >-
       Records about a student kept by a school-employed nurse are generally
       education records under FERPA. Share them inside the school only with
@@ -32,6 +34,8 @@ requirements:
   - id: parent-access
     title: Give parents access to their child's health records
     short: "Parents can see their child's health records."
+    staff: "Send parent requests for health records to the nurse. Parents have the right to see them."
+    family_section: rights
     summary: >-
       Texas law gives parents the right to review their child's school
       records, including health records, and Chapter 26 lists other parental

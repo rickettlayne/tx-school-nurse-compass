@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Campus walkthrough | {{ site.name }}{% endblock %}
+{% block content %}
+<div class="wf-head">
+  <h1>Campus walkthrough</h1>
+  <p class="lead">Answer a few questions about your campus, then work through each stage. You'll only see the rules that apply to you. Each rule shows what you do, what to tell staff, and what to tell families. Your progress is saved on this device only.</p>
+</div>
+<div class="wf-progress no-print" aria-live="polite">
+  <div class="bar"><span id="wf-bar"></span></div>
+  <p id="wf-count">Start with your campus profile.</p>
+</div>
+<ol class="stepper no-print" id="wf-steps" aria-label="Stages"></ol>
+<div id="wf-panels"></div>
+<noscript><p class="callout">The walkthrough needs JavaScript. You can still use the <a href="index.html">topic pages</a> and the <a href="quick-reference.html">one-page summary</a>.</p></noscript>
+<script type="application/json" id="wf-data">{{ wf_json | safe }}</script>
+<script src="assets/workflow.js"></script>
+{% endblock %}

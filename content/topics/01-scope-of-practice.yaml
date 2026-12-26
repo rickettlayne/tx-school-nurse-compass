@@ -10,6 +10,7 @@ requirements:
   - id: npa-standards
     title: Follow the Nursing Practice Act and BON standards in every setting
     short: "Your nursing license rules come first. District policy can't expand what you're allowed to do."
+    staff: "Don't ask the nurse to do tasks outside their nursing license. District policy can't override nursing law."
     summary: >-
       Every RN and LVN in a school must meet the BON's minimum standards of
       nursing practice (accurate assessment, documentation, safe medication
@@ -35,6 +36,8 @@ requirements:
   - id: lvn-supervision
     title: LVNs must work under the direction of an RN or physician
     short: "LVNs can't work on their own. An RN or physician must supervise them."
+    staff: "An LVN on campus must have an RN or doctor supervising them. Principals should know who that is."
+    when: [delegation]
     summary: >-
       An LVN may not practice independently in a school. BON Position
       Statement 15.13 (Role of LVNs and RNs in School Health) says the LVN
@@ -55,6 +58,8 @@ requirements:
   - id: delegation
     title: Delegate tasks to unlicensed staff only under BON delegation rules
     short: "Only an RN can hand nursing tasks to other staff, and must train and supervise them."
+    staff: "Staff who give medicine or care for a student must be trained and checked by the RN first."
+    when: [delegation]
     summary: >-
       An RN may delegate some tasks (for example routine medication
       administration) to unlicensed school staff only when BON delegation
@@ -100,6 +105,7 @@ requirements:
   - id: no-staffing-ratio
     title: Know that Texas sets no school nurse staffing ratio
     short: "Texas doesn't require a nurse on every campus, so trained staff fill gaps you must cover."
+    staff: "When the nurse isn't on campus, trained staff cover diabetes care, EpiPens, naloxone, seizures and AEDs. Know who they are."
     summary: >-
       Texas law does not require a nurse on every campus or set a
       nurse-to-student ratio. Several laws therefore rely on trained

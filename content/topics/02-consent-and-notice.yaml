@@ -12,6 +12,8 @@ requirements:
   - id: sb12-health-care-consent
     title: Get active parental consent before health-care services, except in emergencies
     short: "Get a parent's OK before treatment beyond first aid, except in an emergency."
+    staff: "Don't give care beyond first aid without checking parent permission with the nurse. In an emergency, act and call 911."
+    family_section: consent
     summary: >-
       Health-care services require active, informed parental consent before
       they are given. Emergency care is the exception. Districts may not use
@@ -35,6 +37,8 @@ requirements:
   - id: sb12-first-aid-opt-out
     title: Give first aid and other health-related services unless a parent opted out
     short: "Give first aid unless the parent said no in writing."
+    staff: "You may give first aid and basic care (a bandage, ice, wiping a nosebleed) unless the nurse says the parent opted out."
+    family_section: consent
     summary: >-
       First aid is a health-related service. It does not need consent in
       advance, and districts must not require an opt-in for first aid or for
@@ -58,6 +62,8 @@ requirements:
   - id: sb12-screening-consent
     title: Get prior consent before health screenings and well-being questionnaires
     short: "Get a parent's OK before screenings or health questionnaires."
+    staff: "Don't hand out health surveys or questionnaires unless parents have given permission."
+    family_section: consent
     summary: >-
       A health screening form or well-being questionnaire needs a parent's
       prior consent. DSHS has published an FAQ on how SB 12 applies to the
@@ -78,6 +84,8 @@ requirements:
   - id: sb12-notice
     title: Tell parents which health-related services are available on the campus
     short: "Parents must be told which health services the campus offers and that they can say no."
+    staff: "Administrators: the parent notice must list each health service on campus. Update it when services change."
+    family_section: consent
     summary: >-
       Districts must notify parents of each health-related service available
       on the campus and of the parent's right to withhold or decline consent.

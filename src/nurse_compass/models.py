@@ -80,6 +80,9 @@ class Requirement:
     calendar: list[CalendarItem] = field(default_factory=list)
     topic_id: str = ""
     short_text: str | None = None
+    staff: str | None = None
+    family_section: str | None = None
+    when: list[str] = field(default_factory=list)
 
     @property
     def short(self) -> str:
@@ -124,6 +127,9 @@ class Requirement:
             calendar=calendar,
             topic_id=topic_id,
             short_text=data.get("short"),
+            staff=data.get("staff"),
+            family_section=data.get("family_section"),
+            when=list(data.get("when") or []),
         )
 
 
@@ -166,6 +172,17 @@ class Source:
     title: str
     url: str
     topics: tuple[str, ...]
+
+
+def profile_tags(site: dict) -> set[str]:
+    """All tags the workflow's campus profile questions can set."""
+    tags = set()
+    for q in site.get("profile") or []:
+        if q.get("multi"):
+            tags.update(o["tag"] for o in q["options"])
+        else:
+            tags.add(q["tag"])
+    return tags
 
 
 @dataclass

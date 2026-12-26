@@ -9,6 +9,7 @@ requirements:
   - id: shac
     title: Support the School Health Advisory Council
     short: "Every district has a School Health Advisory Council that meets at least 4 times a year."
+    staff: "Administrators: the School Health Advisory Council must meet at least 4 times a year. Invite the nurse."
     summary: >-
       District boards must appoint a SHAC of at least five members, a
       majority of them parents who are not district employees. It meets at
@@ -28,6 +29,7 @@ requirements:
   - id: coordinated-school-health
     title: Coordinated school health program
     short: "Elementary and middle schools must run an approved coordinated school health program."
+    when: [elementary, middle]
     summary: >-
       Districts must implement a TEA-approved coordinated school health
       program for elementary and middle school students, which includes

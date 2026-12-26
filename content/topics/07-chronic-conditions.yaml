@@ -10,6 +10,9 @@ requirements:
   - id: diabetes-plans
     title: Diabetes management plans and individualized health plans
     short: "Get the doctor's diabetes plan each year and write the school health plan from it."
+    staff: "Teachers of students with diabetes: read the student's health plan and know the signs of low blood sugar."
+    family_section: health-plans
+    when: [diabetes]
     summary: >-
       The parent provides a diabetes management and treatment plan from the
       student's physician. The school nurse, in cooperation with the
@@ -32,6 +35,8 @@ requirements:
   - id: diabetes-udca
     title: Train unlicensed diabetes care assistants
     short: "Train staff diabetes helpers: at least 1 per campus with a full-time nurse, 3 without."
+    staff: "Principals: recruit trained diabetes care assistants (at least 1 with a full-time nurse, 3 without). Staff can't be forced to serve."
+    when: [diabetes]
     summary: >-
       The principal of each school with a student with diabetes must seek
       employees who are not health care professionals to serve as unlicensed
@@ -59,6 +64,9 @@ requirements:
   - id: seizure-plan
     title: Accept and use seizure management and treatment plans
     short: "Parents may give you a seizure plan on the TEA form. Review it and share it with staff."
+    staff: "Teachers of students with seizures: read the seizure plan. During a seizure, time it, keep the student safe and call the nurse."
+    family_section: health-plans
+    when: [seizures]
     summary: >-
       A parent may submit a seizure management and treatment plan,
       developed with the student's treating physician on the TEA form. The
@@ -80,6 +88,7 @@ requirements:
   - id: seizure-training
     title: Complete seizure training (nurses) and seizure awareness training (staff)
     short: "You must take the state's online seizure course. Other staff take an awareness course."
+    staff: "All staff who work with students must complete the online seizure awareness course."
     summary: >-
       School nurses must complete a TEA-approved online course on managing
       students with seizure disorders. Other employees who regularly work
@@ -99,6 +108,9 @@ requirements:
   - id: food-allergy
     title: Food allergy and anaphylaxis policy
     short: "Districts need a food allergy policy, reviewed yearly, and must ask about allergies at enrollment."
+    staff: "Know which students have food allergies and their emergency plan. Watch for hives, swelling or trouble breathing."
+    family_section: health-plans
+    when: [food_allergy]
     summary: >-
       Districts and charter schools must adopt a policy for students with a
       diagnosed food allergy at risk for anaphylaxis, based on the DSHS
@@ -122,6 +134,8 @@ requirements:
   - id: section-504
     title: Health services under Section 504 and IDEA
     short: "Health conditions that affect learning may need a 504 plan or health services in the IEP."
+    staff: "Follow the health accommodations in a student's 504 plan or IEP."
+    family_section: health-plans
     summary: >-
       Students whose health conditions limit a major life activity may need
       a Section 504 plan, and students in special education may need school

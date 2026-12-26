@@ -52,6 +52,10 @@ laws take effect September 1.
   citations:                     # at least one; https links only
     - label: Tex. Educ. Code §38.031
       url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm#38.031
+  short: One-line answer           # shown first everywhere
+  staff: Plain sentence for teachers and administrators   # optional
+  family_section: stay-home      # optional; id of a section in content/family/en.yaml
+  when: [elementary]             # optional; profile tags from site.yaml that make it apply
   status: verified               # verified | review
   last_verified: 2026-12-19
   recent_change: ...             # optional

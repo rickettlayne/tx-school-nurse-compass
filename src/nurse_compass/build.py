@@ -38,6 +38,51 @@ def search_index(guide: Guide) -> list[dict]:
     ]
 
 
+def workflow_data(guide: Guide, needs_review: set[str]) -> dict:
+    """Everything the guided workflow page needs, as plain JSON."""
+    return {
+        "profile": guide.site.get("profile") or [],
+        "stages": [
+            {
+                "id": cat.slug,
+                "name": cat.name,
+                "when": cat.when,
+                "rules": [
+                    {
+                        "id": r.id,
+                        "title": r.title,
+                        "short": r.short,
+                        "actions": r.actions,
+                        "staff": r.staff,
+                        "family": r.family_section,
+                        "when": r.when,
+                        "deadline": r.deadline or r.frequency,
+                        "review": r.id in needs_review,
+                        "url": f"topics/{r.topic_id}.html#{r.id}",
+                        "law": [{"label": c.label, "url": c.url} for c in r.citations],
+                    }
+                    for t in cat.topics for r in t.requirements
+                ],
+            }
+            for cat in guide.categories()
+        ],
+        "family": [
+            {
+                "code": f.code, "name": f.name, "dir": f.dir, "reviewed": f.reviewed,
+                "note": f.ui.get("translation_note", ""), "title": f.ui["title"],
+                "ask": f.ui["ask_nurse"],
+                "sections": {sec.id: {"title": sec.title, "items": sec.items} for sec in f.sections},
+            }
+            for f in guide.family
+        ],
+    }
+
+
+def _json_for_html(data) -> str:
+    # Safe inside a <script> element.
+    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
 def build_site(guide: Guide, out_dir: Path, today: dt.date | None = None) -> list[Path]:
     """Write the full site to out_dir and return the list of pages written."""
     today = today or dt.date.today()
@@ -66,6 +111,8 @@ def build_site(guide: Guide, out_dir: Path, today: dt.date | None = None) -> lis
         ("checklist.html", "checklist.html", {"root": "", "page": "checklist"}),
         ("changes.html", "changes.html", {"root": "", "page": "changes"}),
         ("about.html", "about.html", {"root": "", "page": "about"}),
+        ("workflow.html", "workflow.html", {"root": "", "page": "workflow",
+                                            "wf_json": _json_for_html(workflow_data(guide, needs_review))}),
     ]
     if guide.family:
         pages.append(("family/index.html", "family_index.html", {"root": "../", "page": "family"}))

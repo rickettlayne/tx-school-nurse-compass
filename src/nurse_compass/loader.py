@@ -6,7 +6,7 @@ from pathlib import Path
 
 import yaml
 
-from .models import Change, ContentError, FamilyGuide, Guide, Source, Topic, _check_url, _to_date
+from .models import profile_tags, Change, ContentError, FamilyGuide, Guide, Source, Topic, _check_url, _to_date
 
 DEFAULT_CONTENT_DIR = Path(__file__).resolve().parents[2] / "content"
 
@@ -79,6 +79,14 @@ def _cross_check(guide: Guide) -> None:
     _no_duplicates([r.id for r in guide.requirements], "requirement id")
     _no_duplicates([s.id for s in guide.sources], "source id")
     known = set(topic_ids)
+    tags = profile_tags(guide.site)
+    family_ids = {sec.id for sec in guide.family[0].sections} if guide.family else set()
+    for r in guide.requirements:
+        for tag in r.when:
+            if tag not in tags:
+                raise ContentError(f"requirement '{r.id}': 'when' tag '{tag}' is not a profile question in site.yaml")
+        if r.family_section and r.family_section not in family_ids:
+            raise ContentError(f"requirement '{r.id}': family_section '{r.family_section}' is not in the family guide")
     for change in guide.changes:
         for t in change.topics:
             if t not in known:

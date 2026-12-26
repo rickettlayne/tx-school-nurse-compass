@@ -12,6 +12,8 @@ requirements:
   - id: med-written-request
     title: Give prescription medication only with a written parent request and proper labeling
     short: "No medicine without a parent's written request and the original labeled container."
+    staff: "Never give a student medicine yourself unless you're trained and the nurse approved it. Send medicine from home to the nurse."
+    family_section: medicine
     summary: >-
       Immunity for school staff who give prescription medication depends on
       a written request from the parent or guardian, and on giving the
@@ -33,6 +35,8 @@ requirements:
   - id: med-otc
     title: Over-the-counter medicine with parent request, if district policy allows (SB 920)
     short: "If your district allows it, you can give over-the-counter medicine with a parent's written request, without a doctor's order."
+    staff: "Over-the-counter medicine (like Tylenol) still needs a parent's written request. Send students to the nurse."
+    family_section: medicine
     summary: >-
       District or school policy may allow employees, including nurses, to
       give nonprescription medication without an order from the student's
@@ -57,6 +61,8 @@ requirements:
   - id: med-self-carry
     title: Let students carry asthma and anaphylaxis medicine when authorized
     short: "Students can carry inhalers and EpiPens when parent and doctor sign off and the student shows they can use it."
+    staff: "Some students may carry their own inhaler or EpiPen. Don't take it away, and know which students they are."
+    family_section: medicine
     summary: >-
       A student may carry and use prescribed asthma or anaphylaxis medicine
       on school property and at school events when the parent gives signed
@@ -78,6 +84,7 @@ requirements:
   - id: med-psychotropic
     title: Do not recommend psychotropic drugs
     short: "Never suggest a psychiatric drug or diagnosis. You may recommend an evaluation."
+    staff: "Don't tell a parent their child needs ADHD or other psychiatric medicine or a diagnosis. Share what you observe with the nurse or counselor."
     summary: >-
       District employees may not recommend that a student use a
       psychotropic drug, suggest a particular diagnosis, or exclude a
@@ -98,6 +105,8 @@ requirements:
   - id: med-phone-exception
     title: Know the medical exception to the phone ban (HB 1481)
     short: "Phones are banned at school, but a doctor's note can allow one for a medical device."
+    staff: "A student may keep a phone for a medical device (like a glucose monitor) when the principal has a doctor's note."
+    family_section: health-plans
     summary: >-
       Districts must ban or store personal communication devices during the
       school day, but a student may use one under a directive from a
