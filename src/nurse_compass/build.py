@@ -111,6 +111,7 @@ def build_site(guide: Guide, out_dir: Path, today: dt.date | None = None) -> lis
         ("checklist.html", "checklist.html", {"root": "", "page": "checklist"}),
         ("changes.html", "changes.html", {"root": "", "page": "changes"}),
         ("about.html", "about.html", {"root": "", "page": "about"}),
+        ("planner.html", "planner.html", {"root": "", "page": "planner"}),
         ("workflow.html", "workflow.html", {"root": "", "page": "workflow",
                                             "wf_json": _json_for_html(workflow_data(guide, needs_review))}),
     ]

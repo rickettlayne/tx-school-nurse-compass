@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}School calendar planner | {{ site.name }}{% endblock %}
+{% block content %}
+<h1>School calendar planner</h1>
+<p class="lead">Enter your school's key dates, or upload them using the template, and get a dated plan for the whole school year. Legal deadlines are marked separately from suggested dates. Nothing you enter leaves this device.</p>
+
+<section class="planner-steps no-print">
+  <div class="planner-card">
+    <h2>1. Add your school's dates</h2>
+    <p class="hint">Use the <a href="assets/school-calendar-template.csv" download>calendar template</a> (opens in Excel or Google Sheets; the dates in it are examples). Replace them with your district's calendar, save it as CSV, and upload it. Or just type the four key dates below.</p>
+    <label class="upload">Upload your calendar (.csv)
+      <input type="file" id="pl-file" accept=".csv,text/csv">
+    </label>
+    <p id="pl-file-msg" class="small" aria-live="polite"></p>
+    <div class="pl-grid">
+      <label>First day of school<input type="date" id="pl-first_day"></label>
+      <label>End of fall semester<input type="date" id="pl-fall_semester_end"></label>
+      <label>Start of spring semester<input type="date" id="pl-spring_semester_start"></label>
+      <label>Last day of school<input type="date" id="pl-last_day"></label>
+    </div>
+    <p class="small" id="pl-breaks"></p>
+  </div>
+  <div class="planner-card">
+    <h2>2. Choose what applies</h2>
+    <label class="opt"><input type="checkbox" id="pl-an"> Our region does acanthosis nigricans screening</label>
+    <label class="opt"><input type="checkbox" id="pl-stock" checked> We keep stock epinephrine, asthma inhalers or naloxone</label>
+    <label class="opt"><input type="checkbox" id="pl-diabetes" checked> We have students with diabetes, seizures or severe allergies</label>
+    <div class="btn-row">
+      <button class="btn" type="button" id="pl-make">Make my plan</button>
+    </div>
+  </div>
+</section>
+
+<section id="pl-out" hidden>
+  <div class="page-head">
+    <h2 id="pl-title">Your school-year plan</h2>
+    <div class="btn-row no-print">
+      <button class="btn" type="button" id="pl-ics">Add to Google or Outlook calendar (.ics)</button>
+      <button class="btn btn-quiet" type="button" data-print>Print</button>
+    </div>
+  </div>
+  <p class="legend"><span class="badge badge-law">Legal deadline</span> set by Texas law or state rules &nbsp; <span class="badge">Suggested</span> a recommended time that keeps you ahead of the deadlines. Suggested dates skip weekends and the breaks you entered.</p>
+  <p id="pl-ics-msg" class="small" aria-live="polite"></p>
+  <div id="pl-list"></div>
+</section>
+<script src="assets/planner.js"></script>
+{% endblock %}

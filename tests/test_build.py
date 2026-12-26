@@ -11,7 +11,7 @@ def test_build_writes_every_page(tmp_path):
     assert (out / "index.html").exists()
     assert (out / "assets" / "style.css").exists()
     assert (out / "assets" / "search-index.js").read_text().startswith("window.SEARCH_INDEX")
-    assert len(pages) == 7 + 1 + len(guide.family) + len(guide.topics)
+    assert len(pages) == 8 + 1 + len(guide.family) + len(guide.topics)
     for topic in guide.topics:
         html = (out / "topics" / f"{topic.id}.html").read_text()
         for req in topic.requirements:
@@ -57,3 +57,13 @@ def test_workflow_page_embeds_safe_data(tmp_path):
     assert len(data["stages"]) == len(guide.categories())
     assert sum(len(s["rules"]) for s in data["stages"]) == len(guide.requirements)
     assert [f["code"] for f in data["family"]][0] == "en"
+
+
+def test_planner_page_and_template(tmp_path):
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    build_site(guide, tmp_path, today=dt.date(2026, 12, 19))
+    assert "planner.js" in (tmp_path / "planner.html").read_text()
+    template = (tmp_path / "assets" / "school-calendar-template.csv").read_text().splitlines()
+    assert template[0] == "type,start_date,end_date,name"
+    types = {line.split(",")[0] for line in template[1:]}
+    assert {"first_day", "last_day", "holiday", "break"} <= types

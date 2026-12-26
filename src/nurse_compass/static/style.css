@@ -236,3 +236,23 @@ details.req > summary:focus-visible { outline: 3px solid var(--brand); outline-o
 }
 .wf-panel .lang-switch { margin-bottom: .8rem; }
 .wf-panel .btn-row { margin-bottom: 1rem; }
+
+/* Calendar planner */
+.planner-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 1rem; }
+.planner-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: .3rem 1.3rem 1.2rem; }
+.planner-card h2 { font-size: 1.15rem; color: var(--brand); }
+.upload { display: grid; gap: .3rem; font-weight: 600; margin: .6rem 0; }
+.upload input { font: inherit; font-weight: 400; }
+.pl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: .7rem; margin-top: .8rem; }
+.pl-grid label { display: grid; gap: .25rem; font-size: .9rem; font-weight: 600; }
+.pl-grid input { font: inherit; font-size: 16px; padding: .45rem .5rem; border: 1px solid var(--line); border-radius: 8px; min-height: 44px; }
+.legend { color: var(--muted); }
+.badge-law { background: #fde2dd; color: #9b2c1c; }
+.plan { list-style: none; padding: 0; margin: 0 0 1rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+.plan li { display: grid; grid-template-columns: 10.5rem 8rem 1fr; gap: .6rem; align-items: baseline; padding: .6rem 1rem; border-top: 1px solid var(--line); }
+.plan li:first-child { border-top: 0; }
+.plan li.legal { background: #fff7f5; }
+.plan time { font-weight: 600; font-size: .92rem; }
+.plan .badge { justify-self: start; }
+@media (max-width: 640px) { .plan li { grid-template-columns: 1fr; gap: .2rem; } }
+@media print { .plan li { break-inside: avoid; } }
