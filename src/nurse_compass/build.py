@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -25,14 +26,30 @@ def make_env() -> Environment:
     return env
 
 
+def with_synonyms(text: str, groups: list[list[str]]) -> str:
+    """Add the other words of every synonym group that the text mentions."""
+    extra = [
+        " ".join(group)
+        for group in groups
+        if any(re.search(rf"\b{re.escape(word)}", text, re.IGNORECASE) for word in group)
+    ]
+    return " ".join([text, *extra])
+
+
 def search_index(guide: Guide) -> list[dict]:
+    groups = guide.site.get("search_synonyms") or []
     return [
         {
             "id": r.id,
             "title": r.title,
             "topic": guide.topic(r.topic_id).title,
             "url": f"topics/{r.topic_id}.html#{r.id}",
-            "text": " ".join([r.summary, r.applies_to, *r.actions, *(c.label for c in r.citations)]),
+            # Searched in this order of importance (see app.js).
+            "heading": with_synonyms(r.title, groups),
+            "short": with_synonyms(r.short, groups),
+            "text": with_synonyms(
+                " ".join([r.summary, r.applies_to, r.staff or "", *r.actions, *(c.label for c in r.citations)]), groups
+            ),
         }
         for r in guide.requirements
     ]

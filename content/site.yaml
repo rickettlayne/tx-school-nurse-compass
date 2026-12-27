@@ -71,3 +71,19 @@ profile:
   - id: an_region
     tag: an_region
     question: "Is your region part of the acanthosis nigricans (diabetes risk) screening program?"
+
+# Words that mean the same thing in the home-page search. A rule that mentions
+# one word in a group is also found by the others.
+search_synonyms:
+  - [EpiPen, epinephrine, anaphylaxis]
+  - [inhaler, albuterol, asthma]
+  - [Narcan, naloxone, overdose, opioid]
+  - [vaccine, immunization, shot]
+  - [medicine, medication, meds]
+  - [over-the-counter, OTC, Tylenol, ibuprofen, nonprescription]
+  - [diabetes, diabetic, insulin]
+  - [seizure, epilepsy]
+  - [defibrillator, AED]
+  - [choking, airway clearance]
+  - [scoliosis, spinal]
+  - [psychotropic, psychiatric, ADHD]

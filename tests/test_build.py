@@ -1,6 +1,6 @@
 import datetime as dt
 
-from nurse_compass.build import build_site
+from nurse_compass.build import build_site, search_index, with_synonyms
 from nurse_compass.loader import DEFAULT_CONTENT_DIR, load_guide
 
 
@@ -67,3 +67,17 @@ def test_planner_page_and_template(tmp_path):
     assert template[0] == "type,start_date,end_date,name"
     types = {line.split(",")[0] for line in template[1:]}
     assert {"first_day", "last_day", "holiday", "break"} <= types
+
+
+def test_search_index_finds_everyday_words():
+    guide = load_guide(DEFAULT_CONTENT_DIR)
+    index = {e["id"]: e for e in search_index(guide)}
+    stock_epi = next(e for e in index.values() if e["title"].startswith("Unassigned epinephrine"))
+    assert "EpiPen" in stock_epi["heading"]
+    assert all(r.short in index[r.id]["short"] for r in guide.requirements)
+
+
+def test_synonyms_are_added_only_when_a_word_of_the_group_is_present():
+    groups = [["vaccine", "shots"]]
+    assert with_synonyms("Check vaccines", groups) == "Check vaccines vaccine shots"
+    assert with_synonyms("Check lice", groups) == "Check lice"
