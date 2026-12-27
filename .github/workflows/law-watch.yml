@@ -44,7 +44,6 @@ jobs:
           cat /etc/ssl/certs/ca-certificates.crt /tmp/bon.pem > /tmp/ca-bundle.pem
           echo "SSL_CERT_FILE=/tmp/ca-bundle.pem" >> "$GITHUB_ENV"
       - run: nurse-compass watch --update --report law-watch-report.md
-      - run: cat content/sources.lock.json
       - run: cat law-watch-report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: peter-evans/create-pull-request@v7
         if: github.ref == 'refs/heads/main'
