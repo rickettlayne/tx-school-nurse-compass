@@ -9,6 +9,11 @@ printable guide, and it is built to be kept current as laws change.
 > Version 2 of the project formerly called *SchoolCare Clarity*. Version 1 used AI to explain consent forms
 > to parents; version 2 covers every area of school nursing law and runs for free with no AI costs or server.
 
+**Live site:** https://tx-school-nurse-compass.netlify.app
+
+**Looking after the site?** Start with [How to update the site](docs/updating-the-site.md). Settings are explained in
+[How the project is set up](docs/configuration.md).
+
 ## What's in it
 
 | Page | What it does |
@@ -41,7 +46,8 @@ checks them and sets `reviewed: true`. To add a language, copy `es.yaml`, transl
 3. **`nurse-compass review`** lists every requirement that is due for re-verification.
 4. After each legislative session, re-verify every topic and add an entry to [`content/changes.yaml`](content/changes.yaml).
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the step-by-step update process.
+The law watcher can also be run at any time, and it starts a new school year checklist every July 1.
+See [How to update the site](docs/updating-the-site.md), and [CONTRIBUTING.md](CONTRIBUTING.md) for editing topic files.
 
 ## Run it on your computer
 
@@ -76,8 +82,7 @@ After that, a push to `main` updates the live site if it changes the guide's con
 each live update uses 15 of 300 monthly credits, and the site pauses until the next month if they run out, so group
 small edits together.
 
-For the weekly law watcher, open **Settings → Actions → General** on GitHub, allow **"Read and write permissions"**
-and tick **"Allow GitHub Actions to create and approve pull requests"**.
+One GitHub setting is needed for the law watcher; see [How the project is set up](docs/configuration.md#github-settings).
 
 ## Project layout
 
@@ -95,6 +100,7 @@ src/nurse_compass/
   cli.py                 the nurse-compass command
   templates/, static/    HTML templates, CSS, JavaScript
 tests/                   pytest suite
+docs/                     how to update and configure the site
 .github/workflows/       tests; weekly law watch
 netlify.toml             how Netlify builds the site
 ```

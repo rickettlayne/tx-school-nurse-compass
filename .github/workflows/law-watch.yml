@@ -32,8 +32,19 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e .
+      # The Board of Nursing site leaves out its intermediate certificate, which
+      # browsers fetch by themselves but Python does not. Get it, and use it only
+      # if it checks out against the system's trusted roots.
+      - name: Complete the Board of Nursing certificate chain
+        continue-on-error: true
+        run: |
+          curl -sSf --retry 3 -o /tmp/bon.der http://crt.sectigo.com/SectigoPublicServerAuthenticationCAOVR36.crt
+          openssl x509 -inform der -in /tmp/bon.der -out /tmp/bon.pem
+          openssl verify /tmp/bon.pem
+          cat /etc/ssl/certs/ca-certificates.crt /tmp/bon.pem > /tmp/ca-bundle.pem
+          echo "SSL_CERT_FILE=/tmp/ca-bundle.pem" >> "$GITHUB_ENV"
       - run: nurse-compass watch --update --report law-watch-report.md
-      - run: cat content/sources.lock.json; openssl s_client -connect www.bon.texas.gov:443 -servername www.bon.texas.gov -showcerts </dev/null 2>&1 | openssl x509 -noout -issuer -subject -enddate -ext authorityInfoAccess || true
+      - run: cat content/sources.lock.json
       - run: cat law-watch-report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: peter-evans/create-pull-request@v7
         if: github.ref == 'refs/heads/main'
