@@ -1,20 +1,31 @@
-name: Weekly law watch
+name: Law watch
 
-# Every Monday, check the official sources for changes. If any changed, open
-# (or update) a pull request that records the new fingerprints and lists the
-# topics a reviewer should re-verify before merging.
+# Checks the official sources for changes every Monday, and starts a checklist
+# for the new school year every July 1. Both can also be run at any time from
+# Actions > Law watch > Run workflow.
 on:
   schedule:
-    - cron: "0 13 * * 1"   # Mondays, 8 AM Central (standard time)
+    - cron: "0 13 * * 1"   # Mondays, 7 AM Central standard time (8 AM daylight time)
+    - cron: "0 13 1 7 *"   # July 1, 8 AM Central daylight time
   workflow_dispatch:
+    inputs:
+      new_school_year:
+        description: Also start the new school year checklist
+        type: boolean
+        default: false
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
+  # If any source changed, open (or update) a pull request that records the new
+  # fingerprints and lists the topics to re-verify before merging.
   watch:
+    if: github.event.schedule != '0 13 1 7 *'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,7 +33,10 @@ jobs:
           python-version: "3.12"
       - run: pip install -e .
       - run: nurse-compass watch --update --report law-watch-report.md
+      - run: cat content/sources.lock.json; openssl s_client -connect www.bon.texas.gov:443 -servername www.bon.texas.gov -showcerts </dev/null 2>&1 | openssl x509 -noout -issuer -subject -enddate -ext authorityInfoAccess || true
+      - run: cat law-watch-report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: peter-evans/create-pull-request@v7
+        if: github.ref == 'refs/heads/main'
         with:
           branch: law-watch
           title: "Law watch: official sources changed"
@@ -30,3 +44,44 @@ jobs:
           body-path: law-watch-report.md
           add-paths: content/sources.lock.json
           labels: law-watch
+      # Fail last, so GitHub emails the owner about a source that is no longer watched.
+      - name: Every source could be checked
+        run: "! grep -A20 'Could not check' law-watch-report.md"
+
+  # The watcher only notices changed pages, so ask for a full review each year.
+  new-school-year:
+    if: github.event.schedule == '0 13 1 7 *' || inputs.new_school_year
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Write the checklist
+        run: |
+          start=$(date +%Y)
+          if [ "$(date +%-m)" -gt 8 ]; then start=$((start + 1)); fi
+          echo "TITLE=New school year check: $start-$(( (start + 1) % 100 ))" >> "$GITHUB_ENV"
+          {
+            echo "- [ ] Confirm this year's immunization requirements and exemption form with DSHS"
+            echo "- [ ] Confirm this year's vision, hearing and spinal screening dates with DSHS"
+            echo "- [ ] Read TEA's updates for new laws and parent permission forms"
+            echo "- [ ] Update the example dates in the school calendar template"
+            echo "- [ ] Re-verify the requirements listed below (steps are in CONTRIBUTING.md)"
+            echo "- [ ] Update \`content_reviewed\` and \`current_session_note\` in \`content/site.yaml\`"
+            echo
+            echo "## Requirements due for a check"
+            echo
+            nurse-compass review
+          } > checklist.md
+          { echo "# $TITLE"; cat checklist.md; } >> "$GITHUB_STEP_SUMMARY"
+          cat checklist.md
+      - name: Open the checklist as an issue
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "$TITLE" --body-file checklist.md

@@ -1,37 +1,58 @@
 # Official pages the law watcher checks for changes every week.
 # When one changes, the watcher opens a pull request listing it so a reviewer
 # can re-read the source and update the matching topics.
+#
+# url is the page people open. watch_url is where the watcher reads the text when
+# url is only a shell that loads it with JavaScript (the Texas statutes site).
+# must_contain is text the real page always has; if missing, the check fails
+# loudly instead of quietly watching the wrong page.
 - id: ed-22
   title: Texas Education Code ch. 22 (medication, CPR/AED)
   url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.22.htm
+  watch_url: https://tcss.legis.texas.gov/resources/ED/htm/ED.22.htm
+  must_contain: Sec. 22.0
   topics: [medication, emergencies]
 - id: ed-26
   title: Texas Education Code ch. 26 (parental rights, SB 12)
   url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.26.htm
+  watch_url: https://tcss.legis.texas.gov/resources/ED/htm/ED.26.htm
+  must_contain: Sec. 26.0
   topics: [consent-and-notice, records-and-privacy]
 - id: ed-38
   title: Texas Education Code ch. 38 (health and safety)
   url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.38.htm
+  watch_url: https://tcss.legis.texas.gov/resources/ED/htm/ED.38.htm
+  must_contain: Sec. 38.0
   topics: [immunizations, medication, chronic-conditions, emergencies, concussion, communicable-disease, abuse-and-mental-health, school-health-program]
 - id: hs-36
   title: Health and Safety Code ch. 36 (vision and hearing)
   url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.36.htm
+  watch_url: https://tcss.legis.texas.gov/resources/HS/htm/HS.36.htm
+  must_contain: Sec. 36.0
   topics: [screenings]
 - id: hs-37
   title: Health and Safety Code ch. 37 (spinal screening)
   url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.37.htm
+  watch_url: https://tcss.legis.texas.gov/resources/HS/htm/HS.37.htm
+  must_contain: Sec. 37.0
   topics: [screenings]
 - id: hs-95
   title: Health and Safety Code ch. 95 (type 2 diabetes risk)
   url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.95.htm
+  watch_url: https://tcss.legis.texas.gov/resources/HS/htm/HS.95.htm
+  must_contain: Sec. 95.0
   topics: [screenings]
 - id: hs-168
   title: Health and Safety Code ch. 168 (students with diabetes)
   url: https://statutes.capitol.texas.gov/Docs/HS/htm/HS.168.htm
+  watch_url: https://tcss.legis.texas.gov/resources/HS/htm/HS.168.htm
+  must_contain: Sec. 168.0
   topics: [chronic-conditions]
 - id: fa-261
   title: Family Code ch. 261 (abuse reporting)
   url: https://statutes.capitol.texas.gov/Docs/FA/htm/FA.261.htm
+  watch_url: https://tcss.legis.texas.gov/resources/FA/htm/FA.261.htm
+  must_contain: Sec. 261.0
   topics: [abuse-and-mental-health]
 - id: bon-position-statements
   title: Texas BON position statements

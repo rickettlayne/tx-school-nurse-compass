@@ -1,6 +1,7 @@
 import datetime as dt
 
 from nurse_compass import watch
+from nurse_compass.loader import load_guide
 from nurse_compass.models import Source
 
 SRC = Source("ed-38", "Education Code ch. 38", "https://example.org/ed38", ("medication",))
@@ -33,6 +34,27 @@ def test_unchanged_new_and_error():
         raise OSError("timeout")
 
     assert watch.check_sources([SRC], lock, boom)[0].status == "error"
+
+
+def test_watch_url_is_read_and_wrong_page_is_an_error():
+    seen = []
+    src = Source("ed-38", "Ch. 38", "https://example.org/app", ("medication",),
+                 watch_url="https://example.org/text", must_contain="Sec. 38.0")
+
+    def fetch(url):
+        seen.append(url)
+        return PAGE, "text/html"
+
+    assert watch.check_sources([src], {}, fetch)[0].status == "new"
+    assert seen == ["https://example.org/text"]
+    [shell] = watch.check_sources([src], {}, fake_fetcher(b"<html><body>Texas Statutes</body></html>"))
+    assert shell.status == "error" and "Sec. 38.0" in shell.error
+
+
+def test_every_statute_source_checks_for_its_own_text():
+    for s in load_guide().sources:
+        if "statutes.capitol.texas.gov" in s.url:
+            assert s.watch_url and s.must_contain, s.id
 
 
 def test_report_and_lock_update():

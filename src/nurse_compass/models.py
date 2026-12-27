@@ -172,6 +172,8 @@ class Source:
     title: str
     url: str
     topics: tuple[str, ...]
+    watch_url: str | None = None  # where the watcher reads the text, if not at url
+    must_contain: str | None = None  # text that proves the real page was served
 
 
 def profile_tags(site: dict) -> set[str]:

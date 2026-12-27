@@ -12,6 +12,7 @@ import datetime as dt
 import hashlib
 import json
 import re
+import time
 import urllib.request
 from dataclasses import dataclass
 from html.parser import HTMLParser
@@ -22,6 +23,7 @@ from .models import Source
 
 USER_AGENT = "TexasSchoolNurseCompass-LawWatcher/1.0 (+https://github.com/)"
 MAX_BYTES = 15 * 1024 * 1024
+ATTEMPTS = 3
 
 Fetcher = Callable[[str], tuple[bytes, str]]
 
@@ -62,6 +64,18 @@ def fingerprint(body: bytes, content_type: str) -> str:
 
 
 def http_fetch(url: str) -> tuple[bytes, str]:
+    """Fetch a page, retrying so that a brief outage is not reported as a problem."""
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            return _fetch_once(url)
+        except OSError:
+            if attempt == ATTEMPTS:
+                raise
+            time.sleep(5 * attempt)
+    raise AssertionError("unreachable")
+
+
+def _fetch_once(url: str) -> tuple[bytes, str]:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=60) as resp:  # noqa: S310 - https URLs validated on load
         body = resp.read(MAX_BYTES + 1)
@@ -88,7 +102,9 @@ def check_sources(sources: list[Source], lock: dict, fetcher: Fetcher = http_fet
     results = []
     for source in sources:
         try:
-            body, ctype = fetcher(source.url)
+            body, ctype = fetcher(source.watch_url or source.url)
+            if source.must_contain and source.must_contain not in readable_text(body, ctype):
+                raise ValueError(f"the page loaded but does not contain '{source.must_contain}'; its address may have moved")
             fp = fingerprint(body, ctype)
         except Exception as exc:  # network errors should not stop the other checks
             results.append(CheckResult(source, "error", error=str(exc)))
@@ -104,7 +120,7 @@ def updated_lock(lock: dict, results: list[CheckResult], today: dt.date) -> dict
     for r in results:
         if r.status in ("changed", "new"):
             new_lock[r.source.id] = {
-                "url": r.source.url,
+                "url": r.source.watch_url or r.source.url,
                 "fingerprint": r.fingerprint,
                 "changed_on": today.isoformat(),
             }
