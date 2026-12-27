@@ -33,16 +33,55 @@
   var input = document.getElementById("q");
   var list = document.getElementById("results");
   if (input && list && window.SEARCH_INDEX) {
+    var words = function (text) { return text.toLowerCase().match(/[a-z0-9]+/g) || []; };
+    // Lets "vaccines" match "vaccine" and "screen" match "screening".
+    var stem = function (w) {
+      if (w.length > 5) { w = w.replace(/(ing|[^e]ed)$/, function (m) { return m === "ing" ? "" : m.charAt(0); }); }
+      if (w.length > 3) { w = w.replace(/([^s])s$/, "$1"); }
+      return w.length > 4 ? w.replace(/e$/, "") : w;
+    };
     var index = window.SEARCH_INDEX.map(function (item) {
-      return { item: item, hay: (item.title + " " + item.topic + " " + item.text).toLowerCase() };
+      return {
+        item: item,
+        fields: [[item.heading, 10], [item.short, 5], [item.topic, 3], [item.text, 2]].map(function (f) {
+          var w = words(f[0]);
+          return { words: w, stems: w.map(stem), weight: f[1] };
+        })
+      };
     });
+    var score = function (entry, test) {
+      return entry.fields.reduce(function (sum, f) { return sum + (test(f) ? f.weight : 0); }, 0);
+    };
+    // Scores of every rule for one word. Unfinished words ("vacc") match by their
+    // start, but only if no rule has the whole word, so "lice" never finds "license".
+    var scoresFor = function (term) {
+      var s = stem(term);
+      var whole = index.map(function (e) {
+        return score(e, function (f) { return f.stems.indexOf(s) !== -1; });
+      });
+      if (whole.some(Boolean)) { return whole; }
+      return index.map(function (e) {
+        return score(e, function (f) { return f.words.some(function (w) { return w.indexOf(term) === 0; }); });
+      });
+    };
+    var search = function (terms) {
+      var perTerm = terms.map(scoresFor);
+      return index.map(function (e, i) {
+        var scores = perTerm.map(function (s) { return s[i]; });
+        return {
+          item: e.item,
+          score: scores.every(Boolean) ? scores.reduce(function (a, b) { return a + b; }, 0) : 0
+        };
+      }).filter(function (h) { return h.score; })
+        .sort(function (a, b) { return b.score - a.score; })
+        .slice(0, 12);
+    };
     var render = function () {
-      var terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var terms = words(input.value);
       list.textContent = "";
       if (!terms.length) { list.hidden = true; return; }
-      var hits = index.filter(function (e) {
-        return terms.every(function (t) { return e.hay.indexOf(t) !== -1; });
-      }).slice(0, 12);
+      var hits = search(terms);
+      if (!hits.length && terms.length > 1) { hits = search([terms.join("")]); } // "epi pen"
       if (!hits.length) {
         var none = document.createElement("li");
         none.textContent = "No matching requirements.";
