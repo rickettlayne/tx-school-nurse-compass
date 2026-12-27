@@ -71,7 +71,12 @@ pytest                             # run the tests
 2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. In **Settings → Actions → General**, allow **"Read and write permissions"** and tick
    **"Allow GitHub Actions to create and approve pull requests"** (needed by the weekly law watcher).
-4. Push to `main`. The site is published at `https://<your-username>.github.io/tx-school-nurse-compass/`.
+4. Open **Actions → Test and publish site → Run workflow** and run it on `main`. The site is published at
+   `https://<your-username>.github.io/tx-school-nurse-compass/`.
+5. Optional: to republish automatically on every push to `main`, add a repository variable named `PUBLISH_SITE`
+   with the value `true` under **Settings → Secrets and variables → Actions → Variables**.
+
+Until step 4 or 5, pushes to `main` only run the tests; nothing goes live.
 
 Hosting, the weekly law watcher and the test runs all fit in GitHub's free tier for public repositories.
 
