@@ -1,0 +1,24 @@
+name: Test
+
+# Netlify builds and publishes the site (see netlify.toml); this only checks it.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: nurse-compass validate
+      - run: pytest -q
+      - run: nurse-compass build --out site

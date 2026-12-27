@@ -65,20 +65,19 @@ nurse-compass watch                # check official sources for changes now
 pytest                             # run the tests
 ```
 
-## Put it online for free (GitHub Pages)
+## Put it online for free (Netlify)
 
-1. Push this repository to GitHub and make it **public** (GitHub Pages is free for public repositories).
-2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. In **Settings → Actions → General**, allow **"Read and write permissions"** and tick
-   **"Allow GitHub Actions to create and approve pull requests"** (needed by the weekly law watcher).
-4. Open **Actions → Test and publish site → Run workflow** and run it on `main`. The site is published at
-   `https://<your-username>.github.io/tx-school-nurse-compass/`.
-5. Optional: to republish automatically on every push to `main`, add a repository variable named `PUBLISH_SITE`
-   with the value `true` under **Settings → Secrets and variables → Actions → Variables**.
+1. Sign in to [Netlify](https://app.netlify.com) and choose **Add new project → Import an existing project → GitHub**.
+2. Allow Netlify to access this repository, then select it.
+3. Set the branch to deploy to `main`. Leave the other build settings alone; they come from [`netlify.toml`](netlify.toml).
+4. Select **Deploy**. Netlify gives the site a free `.netlify.app` address, which you can rename.
 
-Until step 4 or 5, pushes to `main` only run the tests; nothing goes live.
+After that, a push to `main` updates the live site if it changes the guide's content or code. On Netlify's free plan
+each live update uses 15 of 300 monthly credits, and the site pauses until the next month if they run out, so group
+small edits together.
 
-Hosting, the weekly law watcher and the test runs all fit in GitHub's free tier for public repositories.
+For the weekly law watcher, open **Settings → Actions → General** on GitHub, allow **"Read and write permissions"**
+and tick **"Allow GitHub Actions to create and approve pull requests"**.
 
 ## Project layout
 
@@ -96,7 +95,8 @@ src/nurse_compass/
   cli.py                 the nurse-compass command
   templates/, static/    HTML templates, CSS, JavaScript
 tests/                   pytest suite
-.github/workflows/       deploy to Pages; weekly law watch
+.github/workflows/       tests; weekly law watch
+netlify.toml             how Netlify builds the site
 ```
 
 ## Privacy

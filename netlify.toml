@@ -1,0 +1,12 @@
+# Netlify reads this file, so nothing needs to be typed into its build settings.
+
+[build]
+  command = "python -m pip install -e . && nurse-compass validate && nurse-compass build --out site"
+  publish = "site"
+  # Skip the build when a push changes nothing the website is made from (each
+  # live update uses monthly credits). Exit 0 skips; anything else builds. The
+  # two commits are equal on a first or cache-free build, which must always run.
+  ignore = "test \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- src content pyproject.toml netlify.toml ':(exclude)content/sources.lock.json'"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
