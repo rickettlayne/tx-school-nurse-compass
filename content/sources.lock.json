@@ -1,0 +1,67 @@
+{
+  "bon-position-statements": {
+    "url": "https://www.bon.texas.gov/practice_bon_position_statements_content.asp.html",
+    "fingerprint": "db1f5f52c68414bab53888a44f0e5de98f7348a74ef7e3411964942f7aba88bf",
+    "changed_on": "2026-12-27"
+  },
+  "dshs-exemptions": {
+    "url": "https://www.dshs.texas.gov/immunizations/school/exemptions",
+    "fingerprint": "6bcab253eb6576a0cfea0dba4c86688bfe76905204af8484a4b884d0fe6120eb",
+    "changed_on": "2026-12-27"
+  },
+  "dshs-vhss-schedule": {
+    "url": "https://www.dshs.texas.gov/vhss-vision-hearing-and-spinal-screening/vhss-screening-schedule",
+    "fingerprint": "f7735eb18ddf714bf0220810aec5c44921e8f106515a88faf542530ccf747746",
+    "changed_on": "2026-12-27"
+  },
+  "dshs-vhss-updates": {
+    "url": "https://www.dshs.texas.gov/vhss-vision-hearing-and-spinal-screening/updates-and-announcements",
+    "fingerprint": "793549e8bd8adbb4df20bd40ce4f131b73782c460c0129cfb5bbfd85f50087dc",
+    "changed_on": "2026-12-27"
+  },
+  "ed-22": {
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.22.htm",
+    "fingerprint": "f1af14f0a43f490a2d6e8c1e438acddd09a3a35c1ef24d6c02bd525202245cc4",
+    "changed_on": "2026-12-27"
+  },
+  "ed-26": {
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.26.htm",
+    "fingerprint": "c1ca96a41a0e1b6747c95b104b2d08ff111cbcdba967f1da33cdea1c481b679e",
+    "changed_on": "2026-12-27"
+  },
+  "ed-38": {
+    "url": "https://tcss.legis.texas.gov/resources/ED/htm/ED.38.htm",
+    "fingerprint": "cdddb666f711e20ce21b2d308bc0d388e4293e5c9d314ec27b7ef4638c8c15f0",
+    "changed_on": "2026-12-27"
+  },
+  "fa-261": {
+    "url": "https://tcss.legis.texas.gov/resources/FA/htm/FA.261.htm",
+    "fingerprint": "2c140f96b07218a28dcb30389683b47a8904bbea541768bcedbd1166b5db5076",
+    "changed_on": "2026-12-27"
+  },
+  "hs-168": {
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.168.htm",
+    "fingerprint": "c69685fd8a4b0d897908729fde5d6e30ff51dc9ed83468a2431c79173e4fb2c1",
+    "changed_on": "2026-12-27"
+  },
+  "hs-36": {
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.36.htm",
+    "fingerprint": "dacc9a240e6d770c59943605fb69a5e74cce1f62e144d9a7532efd21dd806cf0",
+    "changed_on": "2026-12-27"
+  },
+  "hs-37": {
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.37.htm",
+    "fingerprint": "b4f316841589febdcbd9b9a523438c2ef9676c7330466f649a975b5171b30855",
+    "changed_on": "2026-12-27"
+  },
+  "hs-95": {
+    "url": "https://tcss.legis.texas.gov/resources/HS/htm/HS.95.htm",
+    "fingerprint": "92051b0fc3afe8262661624c59622b33a007c744d7006e5e66d14dda81bbadc7",
+    "changed_on": "2026-12-27"
+  },
+  "tea-sb12": {
+    "url": "https://tea.texas.gov/about-tea/news-and-multimedia/correspondence/taa-letters/updated-sb-12-guidance-required-parental-rights-form-and-right-to-health-related-services-information",
+    "fingerprint": "bb3eedcc606fa4d68f827598766615e2c13d143de16c5842eb6d60c80d61f67f",
+    "changed_on": "2026-12-27"
+  }
+}

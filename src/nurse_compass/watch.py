@@ -12,7 +12,9 @@ import datetime as dt
 import hashlib
 import json
 import re
+import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from html.parser import HTMLParser
 from pathlib import Path
@@ -22,6 +24,7 @@ from .models import Source
 
 USER_AGENT = "TexasSchoolNurseCompass-LawWatcher/1.0 (+https://github.com/)"
 MAX_BYTES = 15 * 1024 * 1024
+ATTEMPTS = 3
 
 Fetcher = Callable[[str], tuple[bytes, str]]
 
@@ -62,8 +65,20 @@ def fingerprint(body: bytes, content_type: str) -> str:
 
 
 def http_fetch(url: str) -> tuple[bytes, str]:
+    """Fetch a page, retrying so that a brief outage is not reported as a problem."""
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            return _fetch_once(url)
+        except OSError:
+            if attempt == ATTEMPTS:
+                raise
+            time.sleep(5 * attempt)
+    raise AssertionError("unreachable")
+
+
+def _fetch_once(url: str) -> tuple[bytes, str]:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=60) as resp:  # noqa: S310 - https URLs validated on load
+    with urllib.request.urlopen(req, timeout=30) as resp:  # noqa: S310 - https URLs validated on load
         body = resp.read(MAX_BYTES + 1)
         if len(body) > MAX_BYTES:
             raise ValueError("document is larger than the size limit")
@@ -85,18 +100,22 @@ def load_lock(path: Path) -> dict:
 
 
 def check_sources(sources: list[Source], lock: dict, fetcher: Fetcher = http_fetch) -> list[CheckResult]:
-    results = []
-    for source in sources:
-        try:
-            body, ctype = fetcher(source.url)
-            fp = fingerprint(body, ctype)
-        except Exception as exc:  # network errors should not stop the other checks
-            results.append(CheckResult(source, "error", error=str(exc)))
-            continue
-        previous = lock.get(source.id, {}).get("fingerprint")
-        status = "new" if previous is None else ("unchanged" if previous == fp else "changed")
-        results.append(CheckResult(source, status, fingerprint=fp))
-    return results
+    """Check a few pages at a time, so one slow site does not hold up the rest."""
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return list(pool.map(lambda source: _check_source(source, lock, fetcher), sources))
+
+
+def _check_source(source: Source, lock: dict, fetcher: Fetcher) -> CheckResult:
+    try:
+        body, ctype = fetcher(source.watch_url or source.url)
+        if source.must_contain and source.must_contain not in readable_text(body, ctype):
+            raise ValueError(f"the page loaded but does not contain '{source.must_contain}'; its address may have moved")
+        fp = fingerprint(body, ctype)
+    except Exception as exc:  # network errors should not stop the other checks
+        return CheckResult(source, "error", error=str(exc))
+    previous = lock.get(source.id, {}).get("fingerprint")
+    status = "new" if previous is None else ("unchanged" if previous == fp else "changed")
+    return CheckResult(source, status, fingerprint=fp)
 
 
 def updated_lock(lock: dict, results: list[CheckResult], today: dt.date) -> dict:
@@ -104,7 +123,7 @@ def updated_lock(lock: dict, results: list[CheckResult], today: dt.date) -> dict
     for r in results:
         if r.status in ("changed", "new"):
             new_lock[r.source.id] = {
-                "url": r.source.url,
+                "url": r.source.watch_url or r.source.url,
                 "fingerprint": r.fingerprint,
                 "changed_on": today.isoformat(),
             }

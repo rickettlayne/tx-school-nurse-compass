@@ -39,7 +39,14 @@ def load_guide(content_dir: Path = DEFAULT_CONTENT_DIR) -> Guide:
     changes.sort(key=lambda c: c.date, reverse=True)
 
     sources = [
-        Source(s["id"], s["title"], _check_url(s["url"], "sources.yaml"), tuple(s.get("topics", [])))
+        Source(
+            s["id"],
+            s["title"],
+            _check_url(s["url"], "sources.yaml"),
+            tuple(s.get("topics", [])),
+            watch_url=_check_url(s["watch_url"], "sources.yaml") if s.get("watch_url") else None,
+            must_contain=s.get("must_contain"),
+        )
         for s in _read_yaml(content_dir / "sources.yaml") or []
     ]
 
